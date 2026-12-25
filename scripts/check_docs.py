@@ -31,6 +31,15 @@ def check(path, run):
                 errs.append(f"ký tự | trong công thức nằm trong bảng: {m}")
             if m != m.strip():
                 errs.append(f"thừa khoảng trắng sát dấu $: {m!r}")
+            if re.search(r"[<>]|\\\\|[}\])]_(?! )", m):
+                errs.append(f"GitHub hiển thị sai (xem CONTRIBUTING.md): {m[:80]}")
+        for m in re.finditer(r"\$[^$]+\$", line):
+            if m.start() and re.match(r"[\w\"“]", line[m.start() - 1]):
+                errs.append(f"ký tự dính trước dấu $: {line[max(0, m.start() - 15):m.end()]}")
+    for d in re.findall(r"<details>.*?</details>", text, re.S):
+        rest = re.sub(r"`[^`\n]*`", "", re.sub(r"^```.*?^```", "", d, flags=re.M | re.S))
+        if "```math" in d and "$" in rest:
+            errs.append(f"khối math trong <details> có công thức trong dòng: {d[40:110]!r}")
     for target in re.findall(r"\]\(([^)\s]+)\)", prose):
         if not re.match(r"https?:|mailto:|#", target):
             if not (path.parent / target.split("#")[0]).exists():

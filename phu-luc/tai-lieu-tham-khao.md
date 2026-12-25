@@ -35,3 +35,7 @@ Mọi bài học chỉ dẫn nguồn từ danh sách này.
 | Goh17 | Goh. [Why Momentum Really Works](https://distill.pub/2017/momentum/), Distill (2017) | Ngày 28 |
 | Adam | Kingma, Ba. [Adam: A Method for Stochastic Optimization](https://arxiv.org/abs/1412.6980) (2014) | Ngày 28 |
 | Attn | Vaswani và cộng sự. [Attention Is All You Need](https://arxiv.org/abs/1706.03762) (2017) | Ngày 2, 3 |
+| LoRA | Hu và cộng sự. [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) (2021) | Ngày 7 |
+| AdamW | Loshchilov, Hutter. [Decoupled Weight Decay Regularization](https://arxiv.org/abs/1711.05101) (2017) | Ngày 28 |
+| Reddi18 | Reddi, Kale, Kumar. [On the Convergence of Adam and Beyond](https://arxiv.org/abs/1904.09237) (2018) | Ngày 28 |
+| NB03 | Nadeau, Bengio. [Inference for the Generalization Error](https://doi.org/10.1023/A:1024068626366) (2003) | Ngày 25 |

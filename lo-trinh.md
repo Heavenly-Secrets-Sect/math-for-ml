@@ -1,6 +1,6 @@
 # Lộ trình 30 ngày
 
-Mỗi ngày một bài, dự kiến 1,5 đến 2 giờ: khoảng 45 phút đọc và xem hình, 30 phút tự tính ví dụ và chạy code, phần còn lại làm bài tập. Bận một ngày thì dời lịch, không nên bỏ bài vì bài sau dùng lại bài trước.
+Mỗi ngày một bài, dự kiến 1.5 đến 2 giờ: khoảng 45 phút đọc và xem hình, 30 phút tự tính ví dụ và chạy code, phần còn lại làm bài tập. Bận một ngày thì dời lịch, không nên bỏ bài vì bài sau dùng lại bài trước.
 
 ## Các chủ đề nối với nhau thế nào
 

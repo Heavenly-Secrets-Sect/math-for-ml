@@ -8,7 +8,7 @@
 | $\mathbf{A}, \mathbf{X}$ | Ma trận (chữ hoa đậm) |
 | $A_{ij}$ | Phần tử hàng $i$, cột $j$ của $\mathbf{A}$ |
 | $\mathbf{X} \in \mathbb{R}^{n \times d}$ | Ma trận dữ liệu: $n$ mẫu (hàng), $d$ đặc trưng (cột) |
-| $\mathbf{x}_i$ | Mẫu thứ $i$, viết dạng vector cột |
+| $\mathbf{x}_ i$ | Mẫu thứ $i$, viết dạng vector cột |
 | $\mathbf{A}^\top, \mathbf{A}^{-1}$ | Chuyển vị, nghịch đảo |
 | $\mathbf{I}$ | Ma trận đơn vị |
 | $\lVert \mathbf{x} \rVert_2$ | Chuẩn Euclid; không ghi chỉ số thì hiểu là chuẩn 2 |
