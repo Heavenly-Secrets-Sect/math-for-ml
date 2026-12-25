@@ -1,0 +1,37 @@
+# Tài liệu tham khảo
+
+Mọi bài học chỉ dẫn nguồn từ danh sách này.
+
+## Sách
+
+| Mã | Tài liệu | Dùng cho |
+|---|---|---|
+| MML | Deisenroth, Faisal, Ong. [Mathematics for Machine Learning](https://mml-book.github.io/) (2020), miễn phí. Ch. 2 đại số tuyến tính, 3 hình học giải tích, 4 phân rã ma trận, 5 giải tích vector, 6 xác suất, 7 tối ưu, 9 hồi quy, 10 PCA, 11 GMM, 12 SVM | Cả khoá |
+| VMLS | Boyd, Vandenberghe. [Introduction to Applied Linear Algebra](https://web.stanford.edu/~boyd/vmls/) (2018), miễn phí | Tuần 1 |
+| DL | Goodfellow, Bengio, Courville. [Deep Learning](https://www.deeplearningbook.org/) (2016), miễn phí. Ch. 2 đại số tuyến tính, 3 xác suất và thông tin, 4 tính toán số, 6 mạng truyền thẳng và backprop, 8 tối ưu | Tuần 2, 3, 4 |
+| CVX | Boyd, Vandenberghe. [Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/) (2004), miễn phí | Ngày 27, 28 |
+| PML | Murphy. [Probabilistic Machine Learning: An Introduction](https://probml.github.io/pml-book/book1.html) (2022), miễn phí | Tuần 3, 4 |
+| ISL | James, Witten, Hastie, Tibshirani. [An Introduction to Statistical Learning](https://www.statlearning.com/), miễn phí | Tuần 4 |
+| AoS | Wasserman. [All of Statistics](https://doi.org/10.1007/978-0-387-21736-9) (2004) | Tuần 3, 4 |
+| MCB | Petersen, Pedersen. [The Matrix Cookbook](https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf) (PDF) | Ngày 13 |
+
+## Khoá học và trực quan hoá
+
+| Mã | Tài liệu | Dùng cho |
+|---|---|---|
+| 18.06 | Strang. [MIT 18.06SC Linear Algebra](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/) | Tuần 1 |
+| 18.02 | [MIT 18.02SC Multivariable Calculus](https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/) | Tuần 2 |
+| 18.065 | Strang. [MIT 18.065 Matrix Methods in Data Analysis](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/) | Ngày 7, 28 |
+| 3B1B | 3Blue1Brown: [Linear Algebra](https://www.3blue1brown.com/topics/linear-algebra), [Calculus](https://www.3blue1brown.com/topics/calculus), [Neural Networks](https://www.3blue1brown.com/topics/neural-networks) | Tuần 1, 2 |
+| Stat110 | Blitzstein. [Harvard Statistics 110](https://projects.iq.harvard.edu/stat110) | Tuần 3 |
+| ST | Brown University. [Seeing Theory](https://seeing-theory.brown.edu/) | Tuần 3, 4 |
+| CS229 | Stanford. [CS229: Machine Learning](https://cs229.stanford.edu/) | Ứng dụng |
+
+## Bài báo và bài viết
+
+| Mã | Tài liệu | Dùng cho |
+|---|---|---|
+| Parr18 | Parr, Howard. [The Matrix Calculus You Need For Deep Learning](https://arxiv.org/abs/1802.01528) (2018) | Ngày 13, 14 |
+| Goh17 | Goh. [Why Momentum Really Works](https://distill.pub/2017/momentum/), Distill (2017) | Ngày 28 |
+| Adam | Kingma, Ba. [Adam: A Method for Stochastic Optimization](https://arxiv.org/abs/1412.6980) (2014) | Ngày 28 |
+| Attn | Vaswani và cộng sự. [Attention Is All You Need](https://arxiv.org/abs/1706.03762) (2017) | Ngày 2, 3 |
