@@ -229,7 +229,7 @@ $p(x) = (0.5, 0.5)$, $p(y) = (0.6, 0.4)$. Kiểm tra bốn ô: $0.5 \cdot 0.6 = 
 
 $\mathrm{Cov} = 0.5 \cdot 2 \cdot 3 = 3$. $\mathrm{Var}(X - Y) = 4 + 9 - 2 \cdot 3 = 7$. Cách khác: $\mathbf{a}^\top\boldsymbol{\Sigma}\mathbf{a}$ với $\mathbf{a} = (1, -1)^\top$.
 
-$\displaystyle \boldsymbol{\Sigma} = \begin{bmatrix} 4 & 3 \cr 3 & 9 \end{bmatrix}$
+$\boldsymbol{\Sigma}$ có hai hàng $(4, 3)$ và $(3, 9)$.
 
 </details>
 

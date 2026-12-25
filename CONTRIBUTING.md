@@ -28,7 +28,7 @@ Cuối bài có link sang bài trước và bài sau.
 - Riêng một dòng: khối code có nhãn `math`, không dùng `$$`.
 - Dùng `\lVert x \rVert`, `\lvert x \rvert`, `\mid` thay cho ký tự `|`.
 - Không đặt tiếng Việt trong `\text{}`. Không dùng `\operatorname`, `\bm`, `\newcommand`; dùng `\mathrm`, `\mathbf`.
-- Trong dòng, dùng `\lt`, `\gt` thay cho `<`, `>`; xuống dòng trong ma trận bằng `\cr` thay cho `\\`.
+- Trong dòng, dùng `\lt`, `\gt` thay cho `<`, `>`. Không dùng `\begin{...}`, `\\` hay `\%`: đưa ma trận ra khối riêng, hoặc viết theo hàng.
 - Trong dòng, chỉ số dưới đặt sau dấu ngoặc phải có khoảng trắng: `\mathbf{a}_ j`, nếu không GitHub hiểu `_` là in nghiêng.
 - Không để chữ hoặc dấu nháy dính ngay trước `$`: viết `Poisson $(\lambda)$`.
 - Trong `<details>` có công thức trong dòng thì không dùng khối math (GitHub không render). Viết `$\displaystyle ...$` thành một đoạn riêng.

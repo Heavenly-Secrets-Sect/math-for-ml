@@ -71,7 +71,7 @@ Kiểm lại: phần dư $(-0.6,\ 2,\ 1.2)^\top$ nhân vô hướng với $\math
 
 Ma trận thiết kế có cột đầu toàn số 1, cột hai là $x$. Phương trình chuẩn:
 
-$\displaystyle \begin{bmatrix} 3 & 3 \cr 3 & 5 \end{bmatrix} \begin{bmatrix} b \cr w \end{bmatrix} = \begin{bmatrix} 7 \cr 10 \end{bmatrix}$
+$3b + 3w = 7$ và $3b + 5w = 10$.
 
 Định thức bằng $15 - 9 = 6 \ne 0$ nên nghiệm duy nhất: $b = (7 \cdot 5 - 3 \cdot 10)/6 = 5/6$, $w = (3 \cdot 10 - 3 \cdot 7)/6 = 3/2$.
 
@@ -124,7 +124,7 @@ Ridge dùng $\mathbf{X}^\top\mathbf{X} + \lambda\mathbf{I}$. Với $\mathbf{v} \
 
 Phương sai thành phần thứ $i$ là $\sigma_i^2/(n-1)$: $400/100 = 4$, $100/100 = 1$, $25/100 = 0.25$. Tổng $5.25$.
 
-Một thành phần giữ $4/5.25 = 76.2\%$. Hai thành phần giữ $5/5.25 = 95.2\%$. Vậy cần 2.
+Một thành phần giữ $4/5.25 \approx 0.762$, tức 76.2%. Hai thành phần giữ $5/5.25 \approx 0.952$, tức 95.2%. Vậy cần 2.
 
 Theo Eckart–Young, sai số Frobenius là $\sqrt{5^2} = 5$.
 

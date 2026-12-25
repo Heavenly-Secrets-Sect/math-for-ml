@@ -223,9 +223,7 @@ $\mathbf{A}\mathbf{B}$ cỡ $3 \times 2$. $\mathbf{B}\mathbf{A}$ không có ngh�
 <details>
 <summary>Lời giải</summary>
 
-$\mathbf{e}_ 1$ đứng yên, $\mathbf{e}_ 2$ thành $(0, -1)^\top$. Ghép làm cột:
-
-$\displaystyle \begin{bmatrix} 1 & 0 \cr 0 & -1 \end{bmatrix}, \qquad \det = -1$
+$\mathbf{e}_ 1$ đứng yên, $\mathbf{e}_ 2$ thành $(0, -1)^\top$. Ghép làm cột, ma trận có hai hàng $(1, 0)$ và $(0, -1)$, $\det = -1$.
 
 Diện tích giữ nguyên, hướng bị lật.
 

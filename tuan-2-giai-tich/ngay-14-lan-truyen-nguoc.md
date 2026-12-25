@@ -140,7 +140,7 @@ MLP với ReLU, một mẫu, mất mát $L = \frac12(\hat{y} - y)^2$, đầu ra 
 2. $\nabla_{\mathbf{w}_ 2}L = \mathbf{H}^\top\delta_2 = (-2, 0)^\top$, cỡ $2 \times 1$
 3. $\nabla_{\mathbf{H}}L = \delta_2\mathbf{w}_ 2^\top = (-1, 1)$, cỡ $1 \times 2$
 4. $\boldsymbol{\Delta}_ 1 = (-1, 1) \odot (1, 0) = (-1, 0)$
-5. $\nabla_{\mathbf{W}_ 1}L = \mathbf{X}^\top\boldsymbol{\Delta}_ 1 = \begin{pmatrix} -1 & 0 \cr -2 & 0 \end{pmatrix}$, cỡ $2 \times 2$
+5. $\nabla_{\mathbf{W}_ 1}L = \mathbf{X}^\top\boldsymbol{\Delta}_ 1$ có hai hàng $(-1, 0)$ và $(-2, 0)$, cỡ $2 \times 2$
 
 Nơ-ron ẩn thứ hai có $z = -1 \lt 0$ nên ReLU chặn gradient: cả cột hai bằng 0. Mẫu này không dạy được gì cho nó.
 

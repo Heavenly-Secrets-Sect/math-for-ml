@@ -31,7 +31,7 @@ def check(path, run):
                 errs.append(f"ký tự | trong công thức nằm trong bảng: {m}")
             if m != m.strip():
                 errs.append(f"thừa khoảng trắng sát dấu $: {m!r}")
-            if re.search(r"[<>]|\\\\|[}\])]_(?! )", m):
+            if re.search(r"[<>]|\\\\|\\begin|\\%|[}\])]_(?! )", m):
                 errs.append(f"GitHub hiển thị sai (xem CONTRIBUTING.md): {m[:80]}")
         for m in re.finditer(r"\$[^$]+\$", line):
             if m.start() and re.match(r"[\w\"“]", line[m.start() - 1]):

@@ -121,7 +121,13 @@ Dời đầu vào $\mathbf{h} = (0.01;\ 0)^\top$ thì đầu ra dời khoảng $
 4. Tại $(-1, 0)$: trị riêng $-6$ và 2, điểm yên ngựa.
 5. Cực tiểu này không toàn cục, vì $f \to -\infty$ khi $x \to -\infty$.
 
-**Ví dụ 3: Hessian không chéo.** $f(x,y) = x^2 + xy + y^2$ có $\mathbf{H} = \begin{pmatrix} 2 & 1 \cr 1 & 2 \end{pmatrix}$. Trị riêng 3 theo hướng $(1,1)/\sqrt2$ và 1 theo hướng $(1,-1)/\sqrt2$. Cực tiểu tại gốc, cong gấp 3 lần theo đường chéo chính.
+**Ví dụ 3: Hessian không chéo.** $f(x,y) = x^2 + xy + y^2$ có
+
+```math
+\mathbf{H} = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}
+```
+
+Trị riêng 3 theo hướng $(1,1)/\sqrt2$ và 1 theo hướng $(1,-1)/\sqrt2$. Cực tiểu tại gốc, cong gấp 3 lần theo đường chéo chính.
 
 ## 4. Ứng dụng trong ML
 

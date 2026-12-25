@@ -212,9 +212,7 @@ b = (2, 2.3): [-1.  3.]
 <details>
 <summary>Lời giải</summary>
 
-$\det\mathbf{A} = 3$, nên
-
-$\displaystyle \mathbf{A}^{-1} = \frac{1}{3}\begin{bmatrix} 1 & 1 \cr -1 & 2 \end{bmatrix}, \qquad \mathbf{x} = \frac{1}{3}\begin{bmatrix} 0 + 3 \cr 0 + 6 \end{bmatrix} = \begin{bmatrix} 1 \cr 2 \end{bmatrix}$
+$\det\mathbf{A} = 3$, nên $\mathbf{A}^{-1}$ bằng $\frac{1}{3}$ nhân ma trận có hai hàng $(1, 1)$ và $(-1, 2)$. Vậy $\mathbf{x} = \frac{1}{3}(0 + 3,\ 0 + 6)^\top = (1, 2)^\top$.
 
 Đây là vector ban đầu trong ví dụ Ngày 03.
 

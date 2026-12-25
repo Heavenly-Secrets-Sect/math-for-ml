@@ -235,7 +235,7 @@ Vector $\mathbf{0}$ có tổng thành phần bằng 0 nên thuộc $S$. Cộng h
 
 Từ điều kiện, $x_3 = -x_1 - x_2$, nên
 
-$\displaystyle \mathbf{x} = x_1 \begin{bmatrix} 1 \cr 0 \cr -1 \end{bmatrix} + x_2 \begin{bmatrix} 0 \cr 1 \cr -1 \end{bmatrix}$
+$\mathbf{x} = x_1 (1, 0, -1)^\top + x_2 (0, 1, -1)^\top$
 
 Hai vector này độc lập và sinh ra $S$, nên $\dim S = 2$. Khi trừ trung bình khỏi một vector 3 thành phần, kết quả luôn rơi vào $S$; đó là lý do chỉ còn 2 "bậc tự do".
 
