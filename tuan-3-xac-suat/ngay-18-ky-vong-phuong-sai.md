@@ -27,7 +27,7 @@ Trong ML, hai con số này quyết định mạng sâu có học được khôn
 \mathbb{E}[X] = \sum_x x\,p(x) \quad \mathrm{(discrete)}, \qquad \mathbb{E}[X] = \int_{-\infty}^{\infty} x\,p(x)\,dx \quad \mathrm{(continuous)}
 ```
 
-Kỳ vọng hữu hạn khi $\mathbb{E}[\lvert X \rvert] < \infty$. Không phải phân phối nào cũng thoả: phân phối Cauchy $p(x) = \frac{1}{\pi(1+x^2)}$ không có kỳ vọng, dù nhìn đối xứng quanh 0.
+Kỳ vọng hữu hạn khi $\mathbb{E}[\lvert X \rvert] \lt \infty$. Không phải phân phối nào cũng thoả: phân phối Cauchy $p(x) = \frac{1}{\pi(1+x^2)}$ không có kỳ vọng, dù nhìn đối xứng quanh 0.
 
 Kỳ vọng không nhất thiết là giá trị có thể xảy ra. Một xúc xắc có $\mathbb{E}[X] = 3.5$.
 
@@ -99,7 +99,7 @@ Cách nhớ, khi $X$ chỉ nhận hai giá trị như trong hình: tại hoành 
 
 **Chứng minh (khi $f$ khả vi).** Tiếp tuyến tại $\mu$ nằm dưới hàm lồi: $f(x) \ge f(\mu) + f'(\mu)(x - \mu)$. Thay $x$ bằng $X$ rồi lấy kỳ vọng, số hạng bậc nhất biến mất vì $\mathbb{E}[X - \mu] = 0$.
 
-Hai hệ quả hay dùng: $\mathbb{E}[X^2] \ge (\mathbb{E}[X])^2$, tức phương sai không âm. Và $\mathbb{E}[\log X] \le \log \mathbb{E}[X]$ với $X > 0$.
+Hai hệ quả hay dùng: $\mathbb{E}[X^2] \ge (\mathbb{E}[X])^2$, tức phương sai không âm. Và $\mathbb{E}[\log X] \le \log \mathbb{E}[X]$ với $X \gt 0$.
 
 ### 2.7. Đổi biến cho mật độ
 
@@ -134,7 +134,7 @@ Với vector và phép biến đổi khả nghịch, thừa số trở thành $\
 
 Tương tự $\mathbb{E}[X^2] = 2$, nên $\mathrm{Var}(X) = 2 - 1 = 1$.
 
-**Ví dụ 3. Đổi biến.** $X \sim U(0, 1)$, $Y = X^2$. Trên $(0, 1)$ hàm $x^2$ đơn điệu, $x = \sqrt{y}$, đạo hàm $\frac{1}{2\sqrt{y}}$. Vậy $p_Y(y) = \frac{1}{2\sqrt{y}}$ với $0 < y < 1$. Kiểm tra: $\int_0^1 \frac{dy}{2\sqrt{y}} = 1$. Mật độ tiến ra vô cùng khi $y \to 0$ mà diện tích vẫn bằng 1.
+**Ví dụ 3. Đổi biến.** $X \sim U(0, 1)$, $Y = X^2$. Trên $(0, 1)$ hàm $x^2$ đơn điệu, $x = \sqrt{y}$, đạo hàm $\frac{1}{2\sqrt{y}}$. Vậy $p_Y(y) = \frac{1}{2\sqrt{y}}$ với $0 \lt y \lt 1$. Kiểm tra: $\int_0^1 \frac{dy}{2\sqrt{y}} = 1$. Mật độ tiến ra vô cùng khi $y \to 0$ mà diện tích vẫn bằng 1.
 
 ## 4. Ứng dụng trong ML
 
@@ -160,7 +160,7 @@ Muốn hệ số bằng 1 thì $\mathrm{Var}(w) = 2/n$. Đó là khởi tạo He
 
 ### Dropout
 
-Mỗi đầu ra $h$ bị xoá với xác suất $q$. Khi huấn luyện dùng $\tilde{h} = \frac{m}{1-q}h$ với $m \sim$ Bernoulli$(1-q)$. Coi $h$ cố định:
+Mỗi đầu ra $h$ bị xoá với xác suất $q$. Khi huấn luyện dùng $\tilde{h} = \frac{m}{1-q}h$ với $m \sim$ Bernoulli $(1-q)$. Coi $h$ cố định:
 
 ```math
 \mathbb{E}[\tilde{h}] = \frac{1-q}{1-q}\,h = h, \qquad \mathrm{Var}(\tilde{h}) = \frac{q(1-q)}{(1-q)^2}h^2 = \frac{q}{1-q}h^2
@@ -237,12 +237,12 @@ $\mathbb{E}[X] = 21/6 = 3.5$. $\mathbb{E}[X^2] = 91/6$. $\mathrm{Var}(X) = 91/6 
 
 </details>
 
-**Bài 2.** Chứng minh Nhị thức$(n, p)$ có kỳ vọng $np$ và phương sai $np(1-p)$, không dùng tổng tổ hợp.
+**Bài 2.** Chứng minh Nhị thức $(n, p)$ có kỳ vọng $np$ và phương sai $np(1-p)$, không dùng tổng tổ hợp.
 
 <details>
 <summary>Lời giải</summary>
 
-Viết $X = B_1 + \dots + B_n$ với $B_i$ là Bernoulli$(p)$ độc lập. $\mathbb{E}[B_i] = p$. Vì $B_i^2 = B_i$ nên $\mathrm{Var}(B_i) = p - p^2 = p(1-p)$. Kỳ vọng cộng được nhờ tuyến tính, phương sai cộng được nhờ độc lập.
+Viết $X = B_1 + \dots + B_n$ với $B_i$ là Bernoulli $(p)$ độc lập. $\mathbb{E}[B_i] = p$. Vì $B_i^2 = B_i$ nên $\mathrm{Var}(B_i) = p - p^2 = p(1-p)$. Kỳ vọng cộng được nhờ tuyến tính, phương sai cộng được nhờ độc lập.
 
 </details>
 
@@ -251,9 +251,7 @@ Viết $X = B_1 + \dots + B_n$ với $B_i$ là Bernoulli$(p)$ độc lập. $\ma
 <details>
 <summary>Lời giải</summary>
 
-```math
-\mathrm{Var}\left(\frac{E_1 + E_2}{2}\right) = \frac{\sigma^2 + \sigma^2 + 2c}{4} = \frac{\sigma^2 + c}{2}
-```
+$\displaystyle \mathrm{Var}\left(\frac{E_1 + E_2}{2}\right) = \frac{\sigma^2 + \sigma^2 + 2c}{4} = \frac{\sigma^2 + c}{2}$
 
 Nếu $c = 0$, phương sai giảm một nửa. Nếu $c = \sigma^2$ (hai mô hình sai giống hệt nhau), phương sai vẫn là $\sigma^2$, không lợi gì. Vì vậy ensemble cần các mô hình đa dạng.
 
@@ -264,13 +262,11 @@ Nếu $c = 0$, phương sai giảm một nửa. Nếu $c = \sigma^2$ (hai mô h�
 <details>
 <summary>Lời giải</summary>
 
-$x = \log y$, đạo hàm $1/y$. Vậy với $y > 0$:
+$x = \log y$, đạo hàm $1/y$. Vậy với $y \gt 0$:
 
-```math
-p_Y(y) = \frac{1}{y\sqrt{2\pi}} \exp\left(-\frac{(\log y)^2}{2}\right)
-```
+$\displaystyle p_Y(y) = \frac{1}{y\sqrt{2\pi}} \exp\left(-\frac{(\log y)^2}{2}\right)$
 
-$\mathbb{E}[Y] = e^{1/2} \approx 1.649 > e^0 = 1$, đúng chiều Jensen vì $e^x$ lồi. Hệ quả thực tế: huấn luyện hồi quy trên $\log y$ rồi lấy `exp` của dự đoán trung bình sẽ ước lượng **thấp** trung bình của $y$.
+$\mathbb{E}[Y] = e^{1/2} \approx 1.649 \gt e^0 = 1$, đúng chiều Jensen vì $e^x$ lồi. Hệ quả thực tế: huấn luyện hồi quy trên $\log y$ rồi lấy `exp` của dự đoán trung bình sẽ ước lượng **thấp** trung bình của $y$.
 
 </details>
 

@@ -86,7 +86,7 @@ Vùng ràng buộc L1 có góc nhọn nằm trên các trục toạ độ, nơi 
 <details>
 <summary>Lời giải</summary>
 
-$2(1, 1)^\top + 3(-1, 1)^\top = (-1, 5)^\top$. $\det\mathbf{A} = 1 \cdot 1 - (-1) \cdot 1 = 2$. Hai cột vuông góc, cùng độ dài $\sqrt{2}$, và $\mathbf{e}_1$ quay tới góc 45 độ: đây là phép quay 45 độ ngược chiều kim đồng hồ kèm phóng to $\sqrt{2}$ lần. Diện tích tăng 2 lần.
+$2(1, 1)^\top + 3(-1, 1)^\top = (-1, 5)^\top$. $\det\mathbf{A} = 1 \cdot 1 - (-1) \cdot 1 = 2$. Hai cột vuông góc, cùng độ dài $\sqrt{2}$, và $\mathbf{e}_ 1$ quay tới góc 45 độ: đây là phép quay 45 độ ngược chiều kim đồng hồ kèm phóng to $\sqrt{2}$ lần. Diện tích tăng 2 lần.
 
 </details>
 

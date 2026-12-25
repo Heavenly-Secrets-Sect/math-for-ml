@@ -38,7 +38,7 @@ Nó đo độ bất định của phân phối. Với $K$ giá trị:
 0 \le H(p) \le \log K
 ```
 
-Bằng 0 khi một giá trị có xác suất 1. Bằng $\log K$ khi phân phối đều. **Chứng minh chặn trên** bằng Jensen cho hàm lõm $\log$, lấy tổng trên các $x$ có $p(x) > 0$:
+Bằng 0 khi một giá trị có xác suất 1. Bằng $\log K$ khi phân phối đều. **Chứng minh chặn trên** bằng Jensen cho hàm lõm $\log$, lấy tổng trên các $x$ có $p(x) \gt 0$:
 
 ```math
 H(p) = \mathbb{E}\left[\log\frac{1}{p(x)}\right] \le \log \mathbb{E}\left[\frac{1}{p(x)}\right] = \log \sum_{x:\,p(x)>0} 1 \le \log K
@@ -54,7 +54,7 @@ Dữ liệu thật theo $p$, nhưng ta dùng mô hình $q$ để gán lượng t
 H(p, q) = -\sum_x p(x)\log q(x)
 ```
 
-Trọng số lấy từ $p$ (thực tế xảy ra gì), log lấy từ $q$ (ta tin gì). Nếu có $x$ mà $p(x) > 0$ nhưng $q(x) = 0$ thì $H(p, q) = \infty$: mô hình nói "không thể" với điều đã xảy ra.
+Trọng số lấy từ $p$ (thực tế xảy ra gì), log lấy từ $q$ (ta tin gì). Nếu có $x$ mà $p(x) \gt 0$ nhưng $q(x) = 0$ thì $H(p, q) = \infty$: mô hình nói "không thể" với điều đã xảy ra.
 
 ### 2.3. Phân kỳ KL
 
@@ -64,13 +64,13 @@ Phần trả **thừa** vì dùng $q$ thay cho $p$ là **phân kỳ Kullback–L
 \mathrm{KL}(p \,\Vert\, q) = \sum_x p(x)\log\frac{p(x)}{q(x)} = H(p, q) - H(p)
 ```
 
-**KL không âm**, và bằng 0 khi và chỉ khi $p = q$. Chứng minh bằng Jensen, tổng lấy trên các $x$ có $p(x) > 0$:
+**KL không âm**, và bằng 0 khi và chỉ khi $p = q$. Chứng minh bằng Jensen, tổng lấy trên các $x$ có $p(x) \gt 0$:
 
 ```math
 -\mathrm{KL}(p \,\Vert\, q) = \sum_x p(x)\log\frac{q(x)}{p(x)} \le \log \sum_x p(x)\frac{q(x)}{p(x)} = \log\sum_x q(x) \le \log 1 = 0
 ```
 
-Dấu bằng: vì $\log$ lõm ngặt, dấu $\le$ thứ nhất là đẳng thức chỉ khi $q(x)/p(x)$ bằng cùng một hằng số $c$ tại mọi $x$ có $p(x) > 0$. Dấu $\le$ thứ hai là đẳng thức chỉ khi tổng các $q(x)$ đó bằng 1, nên $c = 1$, tức $p = q$.
+Dấu bằng: vì $\log$ lõm ngặt, dấu $\le$ thứ nhất là đẳng thức chỉ khi $q(x)/p(x)$ bằng cùng một hằng số $c$ tại mọi $x$ có $p(x) \gt 0$. Dấu $\le$ thứ hai là đẳng thức chỉ khi tổng các $q(x)$ đó bằng 1, nên $c = 1$, tức $p = q$.
 
 ```mermaid
 flowchart LR
@@ -126,7 +126,7 @@ Mạng cho ra vector số thực tuỳ ý $\mathbf{z} \in \mathbb{R}^K$, gọi l
 q_k = \frac{e^{z_k / T}}{\sum_{j=1}^{K} e^{z_j / T}}
 ```
 
-$T > 0$ là **nhiệt độ**, mặc định 1. $T$ nhỏ làm phân phối nhọn, $T$ lớn làm nó gần đều. Cộng cùng một hằng số vào mọi logit không đổi kết quả.
+$T \gt 0$ là **nhiệt độ**, mặc định 1. $T$ nhỏ làm phân phối nhọn, $T$ lớn làm nó gần đều. Cộng cùng một hằng số vào mọi logit không đổi kết quả.
 
 ![Bên trái: binary cross-entropy theo xác suất dự đoán. Bên phải: softmax với ba nhiệt độ](../figures/tuan-3/ngay-21-cross-entropy-softmax.png)
 
@@ -235,7 +235,7 @@ KL VAE: công thức 0.818, Monte Carlo 0.818
 - **Tính `log(softmax(z))` theo hai bước.** Xác suất có thể thành 0 và log thành $-\infty$. Dùng log-softmax với phép trừ max.
 - **Nhầm bit với nat.** So sánh với bài báo phải biết họ dùng cơ số nào.
 - **Gọi KL là khoảng cách** rồi đổi chỗ hai đối số tuỳ ý.
-- **Coi loss gần 0 là đích.** Nếu nhãn có nhiễu, giá trị kỳ vọng thấp nhất đạt được là $H(p) > 0$. Xuống dưới mức đó trên tập huấn luyện là dấu hiệu học thuộc.
+- **Coi loss gần 0 là đích.** Nếu nhãn có nhiễu, giá trị kỳ vọng thấp nhất đạt được là $H(p) \gt 0$. Xuống dưới mức đó trên tập huấn luyện là dấu hiệu học thuộc.
 - **Hiểu xác suất softmax là độ tin cậy đã hiệu chỉnh.** Mạng sâu có thể cho 0.99 mà vẫn sai nhiều hơn 1%.
 
 ## 7. Bài tập
@@ -265,9 +265,7 @@ A: $-\log 0.6 \approx 0.511$. B: $-\log 0.99 \approx 0.010$. C: $-\log 0.01 \app
 
 Hai biên đều là $(0.5, 0.5)$, tích biên mỗi ô $0.25$.
 
-```math
-I = 0.8\log_2\frac{0.4}{0.25} + 0.2\log_2\frac{0.1}{0.25} \approx 0.8 \cdot 0.678 - 0.2 \cdot 1.322 \approx 0.278
-```
+$\displaystyle I = 0.8\log_2\frac{0.4}{0.25} + 0.2\log_2\frac{0.1}{0.25} \approx 0.8 \cdot 0.678 - 0.2 \cdot 1.322 \approx 0.278$
 
 Kiểm tra: $H(Y) - H(Y \mid X) = 1 - H\big((0.8, 0.2)\big) \approx 1 - 0.722 = 0.278$ bit.
 

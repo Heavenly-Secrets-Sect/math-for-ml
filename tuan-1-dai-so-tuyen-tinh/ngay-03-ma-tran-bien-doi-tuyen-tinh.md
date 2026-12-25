@@ -28,13 +28,13 @@ Hàm $T: \mathbb{R}^d \to \mathbb{R}^m$ là **tuyến tính** (linear) nếu v�
 T(\mathbf{x} + \mathbf{y}) = T(\mathbf{x}) + T(\mathbf{y}), \qquad T(a\mathbf{x}) = a\,T(\mathbf{x})
 ```
 
-Mọi biến đổi tuyến tính đều viết được thành $T(\mathbf{x}) = \mathbf{A}\mathbf{x}$ với đúng một ma trận $\mathbf{A} \in \mathbb{R}^{m \times d}$. Lý do: $\mathbf{x} = \sum_j x_j \mathbf{e}_j$, nên
+Mọi biến đổi tuyến tính đều viết được thành $T(\mathbf{x}) = \mathbf{A}\mathbf{x}$ với đúng một ma trận $\mathbf{A} \in \mathbb{R}^{m \times d}$. Lý do: $\mathbf{x} = \sum_j x_j \mathbf{e}_ j$, nên
 
 ```math
 T(\mathbf{x}) = \sum_{j=1}^{d} x_j\, T(\mathbf{e}_j)
 ```
 
-Đặt $T(\mathbf{e}_j)$ làm cột thứ $j$ của $\mathbf{A}$ là xong. Hãy nhớ câu này: **cột thứ $j$ cho biết $\mathbf{e}_j$ đi về đâu.**
+Đặt $T(\mathbf{e}_ j)$ làm cột thứ $j$ của $\mathbf{A}$ là xong. Hãy nhớ câu này: **cột thứ $j$ cho biết $\mathbf{e}_ j$ đi về đâu.**
 
 ### Nhân ma trận với vector: hai cách nhìn
 
@@ -149,7 +149,7 @@ flowchart LR
   classDef act fill:#00b894,color:#191919,stroke:#00705a
 ```
 
-**Vì sao cần hàm kích hoạt?** Hai lớp linear liên tiếp, không có gì ở giữa, là $\mathbf{W}_2(\mathbf{W}_1\mathbf{x}) = (\mathbf{W}_2\mathbf{W}_1)\mathbf{x}$, tức chỉ bằng một lớp. Hàm phi tuyến phá sự gộp này.
+**Vì sao cần hàm kích hoạt?** Hai lớp linear liên tiếp, không có gì ở giữa, là $\mathbf{W}_ 2(\mathbf{W}_ 1\mathbf{x}) = (\mathbf{W}_ 2\mathbf{W}_ 1)\mathbf{x}$, tức chỉ bằng một lớp. Hàm phi tuyến phá sự gộp này.
 
 **Attention** cũng là nhân ma trận: $\mathbf{Q}\mathbf{K}^\top$ tính mọi tích vô hướng giữa query và key trong một lần (nguồn: Attn). Ở đây $\mathbf{Q}$ là ma trận query, không phải ma trận trực giao.
 
@@ -223,11 +223,9 @@ $\mathbf{A}\mathbf{B}$ cỡ $3 \times 2$. $\mathbf{B}\mathbf{A}$ không có ngh�
 <details>
 <summary>Lời giải</summary>
 
-$\mathbf{e}_1$ đứng yên, $\mathbf{e}_2$ thành $(0, -1)^\top$. Ghép làm cột:
+$\mathbf{e}_ 1$ đứng yên, $\mathbf{e}_ 2$ thành $(0, -1)^\top$. Ghép làm cột:
 
-```math
-\begin{bmatrix} 1 & 0 \\ 0 & -1 \end{bmatrix}, \qquad \det = -1
-```
+$\displaystyle \begin{bmatrix} 1 & 0 \cr 0 & -1 \end{bmatrix}, \qquad \det = -1$
 
 Diện tích giữ nguyên, hướng bị lật.
 
@@ -264,7 +262,7 @@ Cách 1: $\mathbf{A}\mathbf{B}$ cần $1000^3 = 10^9$ phép nhân, thêm $10^6$ 
 
 | Ý | Công thức |
 |---|---|
-| Cột thứ $j$ của $\mathbf{A}$ | $\mathbf{A}\mathbf{e}_j$ |
+| Cột thứ $j$ của $\mathbf{A}$ | $\mathbf{A}\mathbf{e}_ j$ |
 | Hợp biến đổi | $(\mathbf{A}\mathbf{B})\mathbf{x} = \mathbf{A}(\mathbf{B}\mathbf{x})$ |
 | Chuyển vị của tích | $(\mathbf{A}\mathbf{B})^\top = \mathbf{B}^\top\mathbf{A}^\top$ |
 | Định thức $2 \times 2$ | $ad - bc$, trị tuyệt đối là hệ số diện tích |

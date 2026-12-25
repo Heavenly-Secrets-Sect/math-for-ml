@@ -23,7 +23,7 @@ Hình bên trái là điều hay bị hiểu sai nhất: mật độ bằng 5 ho
 
 **Biến ngẫu nhiên** (random variable) $X$ là một hàm từ không gian mẫu $\Omega$ vào $\mathbb{R}$. Chữ hoa $X$ là biến, chữ thường $x$ là một giá trị cụ thể. Viết $P(X = x)$ là viết gọn xác suất của biến cố gồm mọi kết quả $\omega$ có $X(\omega) = x$.
 
-Ký hiệu $X \sim \mathcal{D}$ đọc là "$X$ tuân theo phân phối $\mathcal{D}$". **i.i.d.** nghĩa là độc lập và cùng phân phối (independent and identically distributed).
+Ký hiệu $X \sim \mathcal{D}$ đọc là: $X$ tuân theo phân phối $\mathcal{D}$". **i.i.d.** nghĩa là độc lập và cùng phân phối (independent and identically distributed).
 
 ### 2.2. PMF: cho biến rời rạc
 
@@ -45,7 +45,7 @@ P(a \le X \le b) = \int_a^b p(x)\,dx, \qquad p(x) \ge 0, \qquad \int_{-\infty}^{
 
 Hệ quả:
 
-- $P(X = a) = 0$, do đó dùng $\le$ hay $<$ không khác nhau.
+- $P(X = a) = 0$, do đó dùng $\le$ hay $\lt$ không khác nhau.
 - $p(x)$ **có thể lớn hơn 1**. Với đoạn rất ngắn $\Delta$ và mật độ liên tục tại $x$, $P(x \le X \le x + \Delta) \approx p(x)\Delta$.
 - $p(x)$ có đơn vị (nghịch đảo đơn vị của $x$). Đổi mét sang centimét thì mật độ đổi, xác suất không đổi.
 
@@ -85,7 +85,7 @@ Mỗi dãy cụ thể có $k$ lần thành công mang xác suất $p^k(1-p)^{n-k
 P(X = k) = \frac{\lambda^k e^{-\lambda}}{k!}, \qquad k = 0, 1, 2, \dots
 ```
 
-Nhị thức$(n, p)$ xấp xỉ Poisson$(np)$ khi $n$ lớn và $p$ **nhỏ**. Ở hình đầu bài $p = 0.3$ không nhỏ nên Poisson quá bè.
+Nhị thức $(n, p)$ xấp xỉ Poisson $(np)$ khi $n$ lớn và $p$ **nhỏ**. Ở hình đầu bài $p = 0.3$ không nhỏ nên Poisson quá bè.
 
 ### 2.6. Ba phân phối liên tục
 
@@ -99,7 +99,7 @@ Nhị thức$(n, p)$ xấp xỉ Poisson$(np)$ khi $n$ lớn và $p$ **nhỏ**. �
 p(x) = \lambda e^{-\lambda x}, \qquad F(x) = 1 - e^{-\lambda x}, \qquad x \ge 0
 ```
 
-Nó **không có trí nhớ**: $P(X > s + t \mid X > s) = \frac{e^{-\lambda(s+t)}}{e^{-\lambda s}} = e^{-\lambda t} = P(X > t)$.
+Nó **không có trí nhớ**: $P(X \gt s + t \mid X \gt s) = \frac{e^{-\lambda(s+t)}}{e^{-\lambda s}} = e^{-\lambda t} = P(X \gt t)$.
 
 **Chuẩn $\mathcal{N}(\mu, \sigma^2)$** (normal, Gauss):
 
@@ -163,7 +163,7 @@ flowchart TD
 P(X > 130) = P\left(Z > \frac{130 - 100}{15}\right) = P(Z > 2) = 1 - \Phi(2) \approx 0.0228
 ```
 
-Nếu nhầm 225 là độ lệch chuẩn, bạn sẽ ra $P(Z > 0.133) \approx 0.447$, sai hoàn toàn.
+Nếu nhầm 225 là độ lệch chuẩn, bạn sẽ ra $P(Z \gt 0.133) \approx 0.447$, sai hoàn toàn.
 
 ## 4. Ứng dụng trong ML
 
@@ -173,9 +173,9 @@ Nếu nhầm 225 là độ lệch chuẩn, bạn sẽ ra $P(Z > 0.133) \approx 0
 |---|---|---|---|
 | Số thực, nhiễu cân đối | $\mathcal{N}(\hat{y}, \sigma^2)$, $\sigma$ cố định | $(y - \hat{y})^2 / (2\sigma^2)$ | MSE |
 | Số thực, có ngoại lai | Laplace tâm $\hat{y}$, độ rộng cố định | tỉ lệ với $\lvert y - \hat{y} \rvert$ | MAE |
-| 0 hoặc 1 | Bernoulli$(\hat{y})$ | $-y\log\hat{y} - (1-y)\log(1-\hat{y})$ | binary cross-entropy |
-| Một trong $K$ lớp | Categorical$(\hat{y}_1, \dots, \hat{y}_K)$ | $-\log \hat{y}_c$, $c$ là lớp đúng | cross-entropy |
-| Số đếm | Poisson$(\hat{y})$ | $\hat{y} - y\log\hat{y}$ | Poisson loss |
+| 0 hoặc 1 | Bernoulli $(\hat{y})$ | $-y\log\hat{y} - (1-y)\log(1-\hat{y})$ | binary cross-entropy |
+| Một trong $K$ lớp | Categorical $(\hat{y}_ 1, \dots, \hat{y}_ K)$ | $-\log \hat{y}_ c$, $c$ là lớp đúng | cross-entropy |
+| Số đếm | Poisson $(\hat{y})$ | $\hat{y} - y\log\hat{y}$ | Poisson loss |
 
 Dòng đầu suy ra ngay: $-\log p(y) = \frac{(y-\hat{y})^2}{2\sigma^2} + \frac{1}{2}\log(2\pi\sigma^2)$, số hạng sau không phụ thuộc $\hat{y}$. Vì mật độ có thể lớn hơn 1, giá trị mất mát này **có thể âm**, không phải lỗi.
 
@@ -234,12 +234,12 @@ Poisson : [0.0498 0.1494 0.224  0.224 ]
 
 ## 7. Bài tập
 
-**Bài 1.** Cho $p(x) = cx$ trên $[0, 2]$, bằng 0 bên ngoài. Tìm $c$, tính $F(x)$ và $P(X > 1)$.
+**Bài 1.** Cho $p(x) = cx$ trên $[0, 2]$, bằng 0 bên ngoài. Tìm $c$, tính $F(x)$ và $P(X \gt 1)$.
 
 <details>
 <summary>Lời giải</summary>
 
-$\int_0^2 cx dx = 2c = 1$ nên $c = 1/2$. Trên $[0, 2]$: $F(x) = x^2/4$. Vậy $P(X > 1) = 1 - 1/4 = 3/4$.
+$\int_0^2 cx dx = 2c = 1$ nên $c = 1/2$. Trên $[0, 2]$: $F(x) = x^2/4$. Vậy $P(X \gt 1) = 1 - 1/4 = 3/4$.
 
 </details>
 
@@ -257,7 +257,7 @@ $X$ có phân phối nhị thức với $n = 20$, $p = 0.25$. Ít nhất một c
 <details>
 <summary>Lời giải</summary>
 
-$\lambda = 1/0.5 = 2$ (mỗi giây). $P(X > 1) = e^{-2} \approx 0.1353$. Do tính không trí nhớ, xác suất chờ thêm hơn 1 giây vẫn là $0.1353$.
+$\lambda = 1/0.5 = 2$ (mỗi giây). $P(X \gt 1) = e^{-2} \approx 0.1353$. Do tính không trí nhớ, xác suất chờ thêm hơn 1 giây vẫn là $0.1353$.
 
 </details>
 
@@ -282,7 +282,7 @@ $\lambda = 1/0.5 = 2$ (mỗi giây). $P(X > 1) = e^{-2} \approx 0.1353$. Do tín
 - $\hat{y} = 4$: $4 - 4\log 4 \approx -1.545$.
 - $\hat{y} = 8$: $8 - 4\log 8 \approx -0.318$.
 
-Đạo hàm theo $\hat{y}$ là $1 - y/\hat{y}$, bằng 0 khi $\hat{y} = y$. Đạo hàm bậc hai $y/\hat{y}^2 > 0$ nên đó là cực tiểu. Giá trị âm vì ta đã bỏ hằng số $\log(y!)$.
+Đạo hàm theo $\hat{y}$ là $1 - y/\hat{y}$, bằng 0 khi $\hat{y} = y$. Đạo hàm bậc hai $y/\hat{y}^2 \gt 0$ nên đó là cực tiểu. Giá trị âm vì ta đã bỏ hằng số $\log(y!)$.
 
 </details>
 

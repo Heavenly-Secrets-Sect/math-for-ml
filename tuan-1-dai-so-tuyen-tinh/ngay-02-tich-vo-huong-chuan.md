@@ -101,7 +101,7 @@ Khi đó xếp hạng theo cosine giảm dần và theo khoảng cách L2 tăng 
 
 Hai vector **trực giao** (orthogonal) nếu $\mathbf{a}^\top\mathbf{b} = 0$. Khi đó công thức khoảng cách rút gọn thành định lý Pythagoras: $\lVert \mathbf{a} + \mathbf{b} \rVert_2^2 = \lVert \mathbf{a} \rVert_2^2 + \lVert \mathbf{b} \rVert_2^2$.
 
-Nhóm vector đôi một trực giao và mỗi vector dài 1 gọi là **trực chuẩn** (orthonormal). Các vector khác không đôi một trực giao thì luôn độc lập: lấy tích vô hướng của $\sum_j c_j \mathbf{v}_j = \mathbf{0}$ với $\mathbf{v}_i$, chỉ còn $c_i \lVert \mathbf{v}_i \rVert_2^2 = 0$, nên $c_i = 0$.
+Nhóm vector đôi một trực giao và mỗi vector dài 1 gọi là **trực chuẩn** (orthonormal). Các vector khác không đôi một trực giao thì luôn độc lập: lấy tích vô hướng của $\sum_j c_j \mathbf{v}_ j = \mathbf{0}$ với $\mathbf{v}_ i$, chỉ còn $c_i \lVert \mathbf{v}_ i \rVert_2^2 = 0$, nên $c_i = 0$.
 
 ## 3. Ví dụ tính tay
 
@@ -123,7 +123,7 @@ Cho $\mathbf{a} = (1, 2, 2)^\top$ và $\mathbf{b} = (2, 0, 1)^\top$.
 
 ## 4. Ứng dụng trong ML
 
-**k-NN** (k-nearest neighbors). Muốn dự đoán nhãn cho $\mathbf{x}$, tìm $k$ mẫu huấn luyện gần nhất rồi bỏ phiếu. Toàn bộ mô hình nằm ở khoảng cách $\lVert \mathbf{x} - \mathbf{x}_i \rVert$. Nếu một đặc trưng tính bằng đồng (hàng triệu) và một đặc trưng tính bằng năm (hàng chục), đặc trưng tiền sẽ quyết định gần như tất cả. Vì vậy cần chuẩn hoá thang đo trước.
+**k-NN** (k-nearest neighbors). Muốn dự đoán nhãn cho $\mathbf{x}$, tìm $k$ mẫu huấn luyện gần nhất rồi bỏ phiếu. Toàn bộ mô hình nằm ở khoảng cách $\lVert \mathbf{x} - \mathbf{x}_ i \rVert$. Nếu một đặc trưng tính bằng đồng (hàng triệu) và một đặc trưng tính bằng năm (hàng chục), đặc trưng tiền sẽ quyết định gần như tất cả. Vì vậy cần chuẩn hoá thang đo trước.
 
 **Tìm kiếm theo nghĩa.** Hệ thống truy hồi văn bản mã hoá câu hỏi và tài liệu thành embedding rồi xếp hạng theo cosine.
 

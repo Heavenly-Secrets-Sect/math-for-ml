@@ -103,7 +103,7 @@ Chia cho $\sigma\sqrt{2\pi}$ thì tổng diện tích dưới $p(x)$ đúng bằ
 - Điểm trái: $0.5 \cdot (0 + 0.25 + 1 + 2.25) = 1.75$.
 - Điểm phải: $0.5 \cdot (0.25 + 1 + 2.25 + 4) = 3.75$.
 - Điểm giữa: $0.5 \cdot (0.0625 + 0.5625 + 1.5625 + 3.0625) = 2.625$.
-- Chính xác: $[x^3/3]_0^2 = 8/3 \approx 2.667$. Điểm giữa tốt hơn hẳn.
+- Chính xác: $[x^3/3]_ 0^2 = 8/3 \approx 2.667$. Điểm giữa tốt hơn hẳn.
 
 **Ví dụ 2: đổi biến.** $\int_0^1 x e^{-x^2}dx$. Đặt $u = x^2$, $du = 2x dx$; cận $0 \to 0$, $1 \to 1$. Kết quả $\frac12 \int_0^1 e^{-u}du = \frac12(1 - e^{-1}) \approx 0.3161$.
 
@@ -207,7 +207,7 @@ Nguyên hàm $x^3 - x^2 + x$. Kết quả $1 - 1 + 1 = 1$.
 
 <details><summary>Lời giải</summary>
 
-$\int_0^1 (x - x^2)dx = \frac12 - \frac13 = \frac16$ nên $c = 6$, và $p \ge 0$ trên $[0,1]$. $P(X \le \frac14) = [3x^2 - 2x^3]_0^{1/4} = \frac{3}{16} - \frac{2}{64} = \frac{5}{32} \approx 0.156$.
+$\int_0^1 (x - x^2)dx = \frac12 - \frac13 = \frac16$ nên $c = 6$, và $p \ge 0$ trên $[0,1]$. $P(X \le \frac14) = [3x^2 - 2x^3]_ 0^{1/4} = \frac{3}{16} - \frac{2}{64} = \frac{5}{32} \approx 0.156$.
 
 </details>
 

@@ -25,7 +25,7 @@ Hàm $f: \mathbb{R}^d \to \mathbb{R}$ nhận vector $\mathbf{x} = (x_1, \dots, x
 \frac{\partial f}{\partial x_i}(\mathbf{x}) = \lim_{h \to 0} \frac{f(\mathbf{x} + h\mathbf{e}_i) - f(\mathbf{x})}{h}
 ```
 
-$\mathbf{e}_i$ là vector đơn vị theo trục $i$: thành phần $i$ bằng 1, còn lại bằng 0. Khi tính tay, coi các biến khác là hằng số và dùng mọi quy tắc của ngày 08.
+$\mathbf{e}_ i$ là vector đơn vị theo trục $i$: thành phần $i$ bằng 1, còn lại bằng 0. Khi tính tay, coi các biến khác là hằng số và dùng mọi quy tắc của ngày 08.
 
 ### Gradient
 
@@ -100,7 +100,7 @@ Nếu $\mathbf{x}^\ast$ là cực trị địa phương ở bên trong miền v�
 3. Mặt phẳng tiếp xúc: $f(2,1) = 6$, nên $z = 6 + 4(x-2) + 4(y-1)$.
 4. Dự báo tại $(2.1;\ 0.9)$: $6 + 0.4 - 0.4 = 6$. Giá trị thật: $4.41 + 1.62 = 6.03$. Sai 0.03, cỡ bình phương của độ dời.
 
-**Ví dụ 2: gradient của MSE.** Dữ liệu ba điểm $(1; 1), (2; 2), (3; 2)$, mô hình $\hat{y} = b + wx$. Bắt đầu với $b = w = 0$, phần dư $\hat{y}_i - y_i$ là $-1, -2, -2$.
+**Ví dụ 2: gradient của MSE.** Dữ liệu ba điểm $(1; 1), (2; 2), (3; 2)$, mô hình $\hat{y} = b + wx$. Bắt đầu với $b = w = 0$, phần dư $\hat{y}_ i - y_i$ là $-1, -2, -2$.
 
 - $L = (1 + 4 + 4)/3 = 3$.
 - $\frac{\partial L}{\partial b} = \frac23(-1 - 2 - 2) = -\frac{10}{3}$.

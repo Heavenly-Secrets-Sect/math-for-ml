@@ -66,7 +66,7 @@ Nếu $\mathbf{A}$ thực và **đối xứng**, mọi chuyện đẹp nhất c�
 \mathbf{A} = \mathbf{Q}\boldsymbol{\Lambda}\mathbf{Q}^\top = \sum_{i=1}^{d} \lambda_i\,\mathbf{q}_i\mathbf{q}_i^\top, \qquad \mathbf{Q}^\top\mathbf{Q} = \mathbf{I}
 ```
 
-**Vì sao vuông góc?** Chứng minh cho trường hợp $\lambda_1 \neq \lambda_2$. Tính $\mathbf{q}_1^\top\mathbf{A}\mathbf{q}_2$ theo hai cách. Cho $\mathbf{A}$ tác động sang phải: $\lambda_2\mathbf{q}_1^\top\mathbf{q}_2$. Cho tác động sang trái, nhờ $\mathbf{A}^\top = \mathbf{A}$: $\lambda_1\mathbf{q}_1^\top\mathbf{q}_2$. Vậy $(\lambda_1 - \lambda_2)\mathbf{q}_1^\top\mathbf{q}_2 = 0$, nên $\mathbf{q}_1^\top\mathbf{q}_2 = 0$.
+**Vì sao vuông góc?** Chứng minh cho trường hợp $\lambda_1 \neq \lambda_2$. Tính $\mathbf{q}_ 1^\top\mathbf{A}\mathbf{q}_ 2$ theo hai cách. Cho $\mathbf{A}$ tác động sang phải: $\lambda_2\mathbf{q}_ 1^\top\mathbf{q}_ 2$. Cho tác động sang trái, nhờ $\mathbf{A}^\top = \mathbf{A}$: $\lambda_1\mathbf{q}_ 1^\top\mathbf{q}_ 2$. Vậy $(\lambda_1 - \lambda_2)\mathbf{q}_ 1^\top\mathbf{q}_ 2 = 0$, nên $\mathbf{q}_ 1^\top\mathbf{q}_ 2 = 0$.
 
 ### Ma trận xác định dương
 
@@ -96,13 +96,13 @@ Muốn tìm trị riêng có trị tuyệt đối lớn nhất của ma trận k
 \mathbf{x}_{k+1} = \frac{\mathbf{A}\mathbf{x}_k}{\lVert\mathbf{A}\mathbf{x}_k\rVert_2}
 ```
 
-**Vì sao chạy được?** Giả sử $\mathbf{A}$ chéo hoá được với $\lvert\lambda_1\rvert \gt \lvert\lambda_2\rvert \ge \dots$, và $\mathbf{x}_0 = \sum_i c_i\mathbf{v}_i$ có $c_1 \neq 0$. Khi đó
+**Vì sao chạy được?** Giả sử $\mathbf{A}$ chéo hoá được với $\lvert\lambda_1\rvert \gt \lvert\lambda_2\rvert \ge \dots$, và $\mathbf{x}_ 0 = \sum_i c_i\mathbf{v}_ i$ có $c_1 \neq 0$. Khi đó
 
 ```math
 \mathbf{A}^k\mathbf{x}_0 = \lambda_1^k\left(c_1\mathbf{v}_1 + \sum_{i \ge 2} c_i\left(\frac{\lambda_i}{\lambda_1}\right)^k\mathbf{v}_i\right)
 ```
 
-Các tỉ số có trị tuyệt đối nhỏ hơn 1 nên tắt dần. **Phương** của $\mathbf{x}_k$ hội tụ về phương của $\mathbf{v}_1$; nếu $\lambda_1 \lt 0$ thì dấu đổi qua lại mỗi bước. Trị riêng ước lượng bằng thương Rayleigh $\mathbf{x}_k^\top\mathbf{A}\mathbf{x}_k$ khi $\lVert\mathbf{x}_k\rVert_2 = 1$.
+Các tỉ số có trị tuyệt đối nhỏ hơn 1 nên tắt dần. **Phương** của $\mathbf{x}_ k$ hội tụ về phương của $\mathbf{v}_ 1$; nếu $\lambda_1 \lt 0$ thì dấu đổi qua lại mỗi bước. Trị riêng ước lượng bằng thương Rayleigh $\mathbf{x}_ k^\top\mathbf{A}\mathbf{x}_ k$ khi $\lVert\mathbf{x}_ k\rVert_2 = 1$.
 
 ![Bên trái, vector lặp xoay dần về phương riêng trội; bên phải, tỉ số hai trị riêng càng gần 1 thì sai số giảm càng chậm](../figures/tuan-1/ngay-06-power-iteration.png)
 
@@ -114,11 +114,11 @@ Các tỉ số có trị tuyệt đối nhỏ hơn 1 nên tắt dần. **Phươn
 
 **Trị riêng.** Vết bằng 4, định thức bằng 3: $\lambda^2 - 4\lambda + 3 = 0$, nên $\lambda_1 = 3$, $\lambda_2 = 1$.
 
-**Vector riêng cho** $\lambda_1 = 3$. $(\mathbf{A} - 3\mathbf{I})\mathbf{v} = \mathbf{0}$ cho $-v_1 + v_2 = 0$, chọn $\mathbf{q}_1 = (1, 1)^\top/\sqrt{2}$.
+**Vector riêng cho** $\lambda_1 = 3$. $(\mathbf{A} - 3\mathbf{I})\mathbf{v} = \mathbf{0}$ cho $-v_1 + v_2 = 0$, chọn $\mathbf{q}_ 1 = (1, 1)^\top/\sqrt{2}$.
 
-**Vector riêng cho** $\lambda_2 = 1$. $v_1 + v_2 = 0$, chọn $\mathbf{q}_2 = (1, -1)^\top/\sqrt{2}$.
+**Vector riêng cho** $\lambda_2 = 1$. $v_1 + v_2 = 0$, chọn $\mathbf{q}_ 2 = (1, -1)^\top/\sqrt{2}$.
 
-**Kiểm tra.** $\mathbf{q}_1^\top\mathbf{q}_2 = 0$, đúng với định lý phổ. Hai trị riêng dương nên $\mathbf{A}$ xác định dương.
+**Kiểm tra.** $\mathbf{q}_ 1^\top\mathbf{q}_ 2 = 0$, đúng với định lý phổ. Hai trị riêng dương nên $\mathbf{A}$ xác định dương.
 
 **Tính** $\mathbf{A}^{10}$ mà không nhân 10 lần:
 
@@ -254,9 +254,7 @@ Các phương trình: $r_1 = r_3$, $r_2 = r_1/2$, $r_3 = r_1/2 + r_2$. Đặt $r
 
 Đặt $\mathbf{c} = \mathbf{Q}^\top\mathbf{x}$. Vì $\mathbf{Q}$ trực giao, $\sum_i c_i^2 = \lVert\mathbf{x}\rVert_2^2 = 1$. Do đó
 
-```math
-\mathbf{x}^\top\mathbf{A}\mathbf{x} = \sum_i \lambda_i c_i^2 \le \lambda_{\max}\sum_i c_i^2 = \lambda_{\max}
-```
+$\displaystyle \mathbf{x}^\top\mathbf{A}\mathbf{x} = \sum_i \lambda_i c_i^2 \le \lambda_{\max}\sum_i c_i^2 = \lambda_{\max}$
 
 Dấu bằng khi $\mathbf{x}$ là vector riêng ứng với $\lambda_{\max}$. PCA dùng đúng kết quả này để tìm hướng có phương sai lớn nhất.
 

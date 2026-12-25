@@ -225,9 +225,7 @@ $1 - 0.999^{512} \approx 0.401$. Union bound cho $512 \cdot 0.001 = 0.512$. Đâ
 
 Phần bù là "tất cả khác nhau":
 
-```math
-P = \frac{365 \cdot 364 \cdots 343}{365^{23}} \approx 0.4927
-```
+$\displaystyle P = \frac{365 \cdot 364 \cdots 343}{365^{23}} \approx 0.4927$
 
 Vậy xác suất trùng khoảng $0.5073$. Có $\binom{23}{2} = 253$ cặp người nên cơ hội trùng nhiều hơn cảm giác ban đầu. Va chạm khoá băm (hash collision) tuân theo cùng phép tính này.
 

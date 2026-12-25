@@ -20,7 +20,7 @@ Người khoẻ đông tới 980. Chỉ 5% của nhóm đông này đã là 49 n
 
 ### 2.1. Xác suất có điều kiện
 
-Với $P(B) > 0$, **xác suất có điều kiện** (conditional probability) của $A$ khi biết $B$ là
+Với $P(B) \gt 0$, **xác suất có điều kiện** (conditional probability) của $A$ khi biết $B$ là
 
 ```math
 P(A \mid B) = \frac{P(A \cap B)}{P(B)}
@@ -30,7 +30,7 @@ Tử số là phần của $A$ còn lại bên trong $B$. Chia cho $P(B)$ để 
 
 ![Hình vuông đơn vị chia cột theo B và phần bù của B, chiều cao mỗi phần đậm là xác suất có điều kiện của A](../figures/tuan-3/ngay-16-thu-hep.png)
 
-Trong hình bên trái, vạch ngang ở hai cột có độ cao khác nhau: biết $B$ hay không làm xác suất của $A$ đổi từ 0.2 sang 0.75. Hình bên phải hai vạch bằng nhau: $A$ và $B$ độc lập. Khi $P(B) > 0$:
+Trong hình bên trái, vạch ngang ở hai cột có độ cao khác nhau: biết $B$ hay không làm xác suất của $A$ đổi từ 0.2 sang 0.75. Hình bên phải hai vạch bằng nhau: $A$ và $B$ độc lập. Khi $P(B) \gt 0$:
 
 ```math
 A, B \; \mathrm{independent} \iff P(A \mid B) = P(A)
@@ -38,7 +38,7 @@ A, B \; \mathrm{independent} \iff P(A \mid B) = P(A)
 
 ### 2.2. Quy tắc nhân
 
-Chuyển mẫu số sang vế kia, với $P(A) > 0$ và $P(B) > 0$:
+Chuyển mẫu số sang vế kia, với $P(A) \gt 0$ và $P(B) \gt 0$:
 
 ```math
 P(A \cap B) = P(A \mid B)\,P(B) = P(B \mid A)\,P(A)
@@ -224,7 +224,7 @@ P(lớp | thư) = [0.909 0.091]
 - **Bỏ quên base rate.** Luôn hỏi: trong quần thể này, lớp dương chiếm bao nhiêu phần?
 - **Nhân bằng chứng phụ thuộc như thể độc lập.** Chạy lại cùng một máy bị lệch không cho bằng chứng mới. Naive Bayes đếm trùng các từ hay đi đôi nên xác suất đầu ra thường quá tự tin.
 - **Xác suất bằng 0.** Một từ chưa gặp ở lớp rác khiến cả tích bằng 0. Cách chữa: làm trơn Laplace, cộng 1 vào mỗi số đếm (và tăng mẫu số tương ứng để tổng xác suất vẫn bằng 1).
-- **Chia cho $P(B) = 0$.** Công thức chỉ có nghĩa khi $P(B) > 0$. Với biến liên tục, ta dùng mật độ có điều kiện (Ngày 19).
+- **Chia cho $P(B) = 0$.** Công thức chỉ có nghĩa khi $P(B) \gt 0$. Với biến liên tục, ta dùng mật độ có điều kiện (Ngày 19).
 
 ## 7. Bài tập
 
@@ -285,7 +285,7 @@ Cược của mô hình: $0.9/0.1 = 9$. Cược prior lúc huấn luyện là 1,
 
 | Tên | Công thức | Ghi nhớ |
 |---|---|---|
-| Có điều kiện | $P(A \mid B) = P(A \cap B) / P(B)$ | cần $P(B) > 0$ |
+| Có điều kiện | $P(A \mid B) = P(A \cap B) / P(B)$ | cần $P(B) \gt 0$ |
 | Quy tắc nhân | $P(A \cap B) = P(A \mid B)P(B)$ | đi dọc nhánh cây thì nhân |
 | Toàn phần | $P(A) = \sum_i P(A \mid B_i)P(B_i)$ | $B_i$ là một phân hoạch |
 | Bayes | $P(H \mid D) = P(D \mid H)P(H) / P(D)$ | posterior tỉ lệ likelihood × prior |

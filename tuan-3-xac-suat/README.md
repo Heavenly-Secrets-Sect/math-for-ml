@@ -103,12 +103,12 @@ $2^2 \cdot 4 + (-1)^2 \cdot 9 = 16 + 9 = 25$. Hằng số 7 không ảnh hưởn
 
 </details>
 
-**Câu 6 (Ngày 18).** So sánh $\mathbb{E}[1/X]$ với $1/\mathbb{E}[X]$ khi $X > 0$. Kiểm tra với $X$ bằng 1 hoặc 4, xác suất $1/2$ mỗi giá trị.
+**Câu 6 (Ngày 18).** So sánh $\mathbb{E}[1/X]$ với $1/\mathbb{E}[X]$ khi $X \gt 0$. Kiểm tra với $X$ bằng 1 hoặc 4, xác suất $1/2$ mỗi giá trị.
 
 <details>
 <summary>Lời giải</summary>
 
-$1/x$ lồi trên $x > 0$, nên Jensen cho $\mathbb{E}[1/X] \ge 1/\mathbb{E}[X]$. Kiểm tra: $\frac{1}{2}(1 + 0.25) = 0.625$, còn $1/2.5 = 0.4$. Đúng chiều.
+$1/x$ lồi trên $x \gt 0$, nên Jensen cho $\mathbb{E}[1/X] \ge 1/\mathbb{E}[X]$. Kiểm tra: $\frac{1}{2}(1 + 0.25) = 0.625$, còn $1/2.5 = 0.4$. Đúng chiều.
 
 </details>
 

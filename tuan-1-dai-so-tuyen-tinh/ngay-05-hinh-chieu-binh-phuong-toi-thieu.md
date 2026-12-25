@@ -69,13 +69,13 @@ Nếu $\mathbf{X}$ có cột trực chuẩn thì $\mathbf{X}^\top\mathbf{X} = \m
 
 ![Ba bước Gram–Schmidt: hai vector ban đầu, trừ phần bóng, chuẩn hoá về độ dài 1](../figures/tuan-1/ngay-05-gram-schmidt.png)
 
-Với các cột $\mathbf{a}_1, \dots, \mathbf{a}_d$ của $\mathbf{X}$:
+Với các cột $\mathbf{a}_ 1, \dots, \mathbf{a}_ d$ của $\mathbf{X}$:
 
 ```math
 \mathbf{u}_j = \mathbf{a}_j - \sum_{i \lt j} (\mathbf{q}_i^\top\mathbf{a}_j)\,\mathbf{q}_i, \qquad \mathbf{q}_j = \frac{\mathbf{u}_j}{\lVert\mathbf{u}_j\rVert_2}
 ```
 
-Ghi lại các hệ số, ta được **phân rã QR** (dạng rút gọn): $\mathbf{X} = \mathbf{Q}\mathbf{R}$. Ma trận $\mathbf{Q} \in \mathbb{R}^{n \times d}$ có cột trực chuẩn; $\mathbf{R} \in \mathbb{R}^{d \times d}$ tam giác trên, với $R_{ij} = \mathbf{q}_i^\top\mathbf{a}_j$ và $R_{jj} = \lVert\mathbf{u}_j\rVert_2$.
+Ghi lại các hệ số, ta được **phân rã QR** (dạng rút gọn): $\mathbf{X} = \mathbf{Q}\mathbf{R}$. Ma trận $\mathbf{Q} \in \mathbb{R}^{n \times d}$ có cột trực chuẩn; $\mathbf{R} \in \mathbb{R}^{d \times d}$ tam giác trên, với $R_{ij} = \mathbf{q}_ i^\top\mathbf{a}_ j$ và $R_{jj} = \lVert\mathbf{u}_ j\rVert_2$.
 
 Thay vào phương trình chuẩn: $\mathbf{R}^\top\mathbf{R}\mathbf{w} = \mathbf{R}^\top\mathbf{Q}^\top\mathbf{y}$. Vì $\mathbf{R}$ khả nghịch, còn lại
 
@@ -136,7 +136,7 @@ Ba điểm $(x, y)$: $(0, 1)$, $(1, 2)$, $(2, 4)$. Tìm đường $y = w_0 + w_1
 
 **Phần dư.** Dự đoán là $(5/6, 7/3, 23/6)^\top$, phần dư $\mathbf{r} = (1/6, -1/3, 1/6)^\top$. Kiểm tra vuông góc: tổng các thành phần bằng 0; và $0 \cdot \tfrac{1}{6} - \tfrac{1}{3} + 2 \cdot \tfrac{1}{6} = 0$. Đúng.
 
-**Bằng QR.** $\mathbf{q}_1 = (1, 1, 1)^\top/\sqrt{3}$. Cột 2 là $(0, 1, 2)^\top$, bóng trên $\mathbf{q}_1$ là $(1, 1, 1)^\top$, nên $\mathbf{u}_2 = (-1, 0, 1)^\top$ và $\mathbf{q}_2 = \mathbf{u}_2/\sqrt{2}$. Vậy
+**Bằng QR.** $\mathbf{q}_ 1 = (1, 1, 1)^\top/\sqrt{3}$. Cột 2 là $(0, 1, 2)^\top$, bóng trên $\mathbf{q}_ 1$ là $(1, 1, 1)^\top$, nên $\mathbf{u}_ 2 = (-1, 0, 1)^\top$ và $\mathbf{q}_ 2 = \mathbf{u}_ 2/\sqrt{2}$. Vậy
 
 ```math
 \mathbf{R} = \begin{bmatrix} \sqrt{3} & \sqrt{3} \\ 0 & \sqrt{2} \end{bmatrix}, \qquad
@@ -260,12 +260,12 @@ $\mathbf{X}^\top\mathbf{X} + \mathbf{I}$ có hai hàng $(4, 3)$ và $(3, 6)$, đ
 
 </details>
 
-**Bài 5.** Các cột của $\mathbf{X}$ đôi một trực giao và khác không. Chứng minh mỗi trọng số tính được riêng: $\hat{w}_j = \mathbf{a}_j^\top\mathbf{y}/\mathbf{a}_j^\top\mathbf{a}_j$. Điều này nói gì về việc thêm hay bớt đặc trưng?
+**Bài 5.** Các cột của $\mathbf{X}$ đôi một trực giao và khác không. Chứng minh mỗi trọng số tính được riêng: $\hat{w}_ j = \mathbf{a}_ j^\top\mathbf{y}/\mathbf{a}_ j^\top\mathbf{a}_ j$. Điều này nói gì về việc thêm hay bớt đặc trưng?
 
 <details>
 <summary>Lời giải</summary>
 
-$\mathbf{X}^\top\mathbf{X}$ là ma trận đường chéo với phần tử $\mathbf{a}_j^\top\mathbf{a}_j$. Phương trình chuẩn tách thành $d$ phương trình rời: $(\mathbf{a}_j^\top\mathbf{a}_j)w_j = \mathbf{a}_j^\top\mathbf{y}$.
+$\mathbf{X}^\top\mathbf{X}$ là ma trận đường chéo với phần tử $\mathbf{a}_ j^\top\mathbf{a}_ j$. Phương trình chuẩn tách thành $d$ phương trình rời: $(\mathbf{a}_ j^\top\mathbf{a}_ j)w_j = \mathbf{a}_ j^\top\mathbf{y}$.
 
 Với đặc trưng trực giao, thêm hay bớt một đặc trưng không đổi trọng số của các đặc trưng khác. Khi đặc trưng tương quan, điều này không còn đúng, nên cần thận trọng lúc diễn giải.
 

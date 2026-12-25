@@ -61,7 +61,7 @@ Không gian hàng vuông góc với không gian null: $\mathbf{A}\mathbf{x} = \m
 
 ![Phía đầu vào có không gian hàng vuông góc không gian null; phía đầu ra có không gian cột vuông góc không gian null trái](../figures/tuan-1/ngay-04-bon-khong-gian-con.png)
 
-Ở hình trái, mọi điểm trên đường xanh lá nét đứt cho cùng một $\mathbf{A}\mathbf{x}$, vì chúng chỉ hơn kém nhau một vector trong không gian null. Tổng quát: nếu $\mathbf{x}_0$ là một nghiệm thì **mọi** nghiệm có dạng $\mathbf{x}_0 + \mathbf{n}$ với $\mathbf{n}$ thuộc không gian null.
+Ở hình trái, mọi điểm trên đường xanh lá nét đứt cho cùng một $\mathbf{A}\mathbf{x}$, vì chúng chỉ hơn kém nhau một vector trong không gian null. Tổng quát: nếu $\mathbf{x}_ 0$ là một nghiệm thì **mọi** nghiệm có dạng $\mathbf{x}_ 0 + \mathbf{n}$ với $\mathbf{n}$ thuộc không gian null.
 
 ### Ma trận nghịch đảo
 
@@ -214,10 +214,7 @@ b = (2, 2.3): [-1.  3.]
 
 $\det\mathbf{A} = 3$, nên
 
-```math
-\mathbf{A}^{-1} = \frac{1}{3}\begin{bmatrix} 1 & 1 \\ -1 & 2 \end{bmatrix}, \qquad
-\mathbf{x} = \frac{1}{3}\begin{bmatrix} 0 + 3 \\ 0 + 6 \end{bmatrix} = \begin{bmatrix} 1 \\ 2 \end{bmatrix}
-```
+$\displaystyle \mathbf{A}^{-1} = \frac{1}{3}\begin{bmatrix} 1 & 1 \cr -1 & 2 \end{bmatrix}, \qquad \mathbf{x} = \frac{1}{3}\begin{bmatrix} 0 + 3 \cr 0 + 6 \end{bmatrix} = \begin{bmatrix} 1 \cr 2 \end{bmatrix}$
 
 Đây là vector ban đầu trong ví dụ Ngày 03.
 

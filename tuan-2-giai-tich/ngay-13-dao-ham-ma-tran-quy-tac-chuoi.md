@@ -130,9 +130,9 @@ Gradient sai thì không giá trị $h$ nào cứu được: đường cam nằm
 
 Tổng là $4t^3$, khớp với đạo hàm trực tiếp của $L = t^4$.
 
-**Ví dụ 2: ma trận không đối xứng.** $\mathbf{A} = \begin{pmatrix} 1 & 2 \\ 0 & 3 \end{pmatrix}$, $\mathbf{x} = (1, 1)^\top$. Khai triển: $\mathbf{x}^\top\mathbf{A}\mathbf{x} = x_1^2 + 2x_1x_2 + 3x_2^2$, gradient $(2x_1 + 2x_2,\ 2x_1 + 6x_2)^\top = (4, 8)^\top$.
+**Ví dụ 2: ma trận không đối xứng.** $\mathbf{A} = \begin{pmatrix} 1 & 2 \cr 0 & 3 \end{pmatrix}$, $\mathbf{x} = (1, 1)^\top$. Khai triển: $\mathbf{x}^\top\mathbf{A}\mathbf{x} = x_1^2 + 2x_1x_2 + 3x_2^2$, gradient $(2x_1 + 2x_2,\ 2x_1 + 6x_2)^\top = (4, 8)^\top$.
 
-Công thức: $(\mathbf{A}+\mathbf{A}^\top)\mathbf{x} = \begin{pmatrix} 2 & 2 \\ 2 & 6 \end{pmatrix}\begin{pmatrix} 1 \\ 1 \end{pmatrix} = (4, 8)^\top$. Nếu dùng nhầm $2\mathbf{A}\mathbf{x}$ thì ra $(6, 6)^\top$, sai.
+Công thức: $(\mathbf{A}+\mathbf{A}^\top)\mathbf{x} = \begin{pmatrix} 2 & 2 \cr 2 & 6 \end{pmatrix}\begin{pmatrix} 1 \cr 1 \end{pmatrix} = (4, 8)^\top$. Nếu dùng nhầm $2\mathbf{A}\mathbf{x}$ thì ra $(6, 6)^\top$, sai.
 
 **Ví dụ 3: một bước hồi quy logistic.** Hai mẫu, cột đầu là hệ số chặn:
 
@@ -267,7 +267,7 @@ $\frac2n\mathbf{X}^\top(\mathbf{X}\mathbf{w}-\mathbf{y}) + 2\lambda\mathbf{w} = 
 
 $\nabla L = \frac1n\mathbf{X}^\top(\mathbf{p}-\mathbf{y})$. Jacobian của $\mathbf{p}$ theo $\mathbf{w}$ là $\mathbf{S}\mathbf{X}$ với $\mathbf{S} = \mathrm{diag}(p_i(1-p_i)) \in \mathbb{R}^{n \times n}$. Vậy $\mathbf{H} = \frac1n\mathbf{X}^\top\mathbf{S}\mathbf{X}$, cỡ $(d \times n)(n \times n)(n \times d)$.
 
-Với $\mathbf{v}$ bất kỳ: $\mathbf{v}^\top\mathbf{H}\mathbf{v} = \frac1n\sum_i p_i(1-p_i)(\mathbf{x}_i^\top\mathbf{v})^2 \ge 0$ nên $L$ lồi.
+Với $\mathbf{v}$ bất kỳ: $\mathbf{v}^\top\mathbf{H}\mathbf{v} = \frac1n\sum_i p_i(1-p_i)(\mathbf{x}_ i^\top\mathbf{v})^2 \ge 0$ nên $L$ lồi.
 
 </details>
 

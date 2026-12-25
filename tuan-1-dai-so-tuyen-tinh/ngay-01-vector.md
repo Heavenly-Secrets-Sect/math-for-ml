@@ -48,13 +48,13 @@ Trong $\mathbb{R}^2$, không gian con chỉ có ba loại: điểm gốc, đư�
 
 ### Tổ hợp tuyến tính và span
 
-Cho các vector $\mathbf{v}_1, \dots, \mathbf{v}_k$ và các số $c_1, \dots, c_k$. Vector
+Cho các vector $\mathbf{v}_ 1, \dots, \mathbf{v}_ k$ và các số $c_1, \dots, c_k$. Vector
 
 ```math
 c_1 \mathbf{v}_1 + c_2 \mathbf{v}_2 + \dots + c_k \mathbf{v}_k
 ```
 
-là một tổ hợp tuyến tính của chúng. Tập **tất cả** tổ hợp tuyến tính gọi là **span** (bao tuyến tính), ký hiệu $\mathrm{span}(\mathbf{v}_1, \dots, \mathbf{v}_k)$. Span luôn là một không gian con: cộng hai tổ hợp hay nhân tổ hợp với một số vẫn cho một tổ hợp.
+là một tổ hợp tuyến tính của chúng. Tập **tất cả** tổ hợp tuyến tính gọi là **span** (bao tuyến tính), ký hiệu $\mathrm{span}(\mathbf{v}_ 1, \dots, \mathbf{v}_ k)$. Span luôn là một không gian con: cộng hai tổ hợp hay nhân tổ hợp với một số vẫn cho một tổ hợp.
 
 ![Ba trường hợp: span của một vector là đường thẳng; thêm vector cùng phương vẫn là đường thẳng; thêm vector khác phương thì phủ cả mặt phẳng](../figures/tuan-1/ngay-01-span.png)
 
@@ -62,7 +62,7 @@ Hình giữa đáng chú ý nhất: có hai vector nhưng span không lớn hơn
 
 ### Độc lập tuyến tính
 
-Các vector $\mathbf{v}_1, \dots, \mathbf{v}_k$ **độc lập tuyến tính** (linearly independent) nếu phương trình
+Các vector $\mathbf{v}_ 1, \dots, \mathbf{v}_ k$ **độc lập tuyến tính** (linearly independent) nếu phương trình
 
 ```math
 c_1 \mathbf{v}_1 + \dots + c_k \mathbf{v}_k = \mathbf{0}
@@ -76,7 +76,7 @@ Vì sao định nghĩa này đúng với ý "không có vector thừa"? Giả s�
 \mathbf{v}_1 = -\frac{c_2}{c_1}\mathbf{v}_2 - \dots - \frac{c_k}{c_1}\mathbf{v}_k
 ```
 
-Vậy $\mathbf{v}_1$ dựng được từ các vector còn lại, bỏ nó đi span không đổi.
+Vậy $\mathbf{v}_ 1$ dựng được từ các vector còn lại, bỏ nó đi span không đổi.
 
 Hai hệ quả hay dùng:
 
@@ -87,9 +87,9 @@ Hai hệ quả hay dùng:
 
 **Cơ sở** (basis) của không gian $S$ là nhóm vector vừa độc lập tuyến tính vừa có span bằng $S$: đủ để đi khắp nơi và không thừa. Một không gian có nhiều cơ sở, nhưng mọi cơ sở đều có cùng số vector. Số đó là **số chiều** (dimension), ký hiệu $\dim S$.
 
-Cơ sở quen thuộc nhất của $\mathbb{R}^2$ là cơ sở chuẩn $\mathbf{e}_1 = (1, 0)^\top$, $\mathbf{e}_2 = (0, 1)^\top$.
+Cơ sở quen thuộc nhất của $\mathbb{R}^2$ là cơ sở chuẩn $\mathbf{e}_ 1 = (1, 0)^\top$, $\mathbf{e}_ 2 = (0, 1)^\top$.
 
-Khi đã chọn cơ sở, mỗi vector có **đúng một** bộ hệ số, gọi là **toạ độ**. Chứng minh: nếu $\mathbf{x} = \sum_i a_i \mathbf{v}_i = \sum_i b_i \mathbf{v}_i$ thì $\sum_i (a_i - b_i)\mathbf{v}_i = \mathbf{0}$. Do độc lập, $a_i = b_i$ với mọi $i$.
+Khi đã chọn cơ sở, mỗi vector có **đúng một** bộ hệ số, gọi là **toạ độ**. Chứng minh: nếu $\mathbf{x} = \sum_i a_i \mathbf{v}_ i = \sum_i b_i \mathbf{v}_ i$ thì $\sum_i (a_i - b_i)\mathbf{v}_ i = \mathbf{0}$. Do độc lập, $a_i = b_i$ với mọi $i$.
 
 ![Cùng vector x có toạ độ (3, 3) trong cơ sở chuẩn và toạ độ (2, 1) trong cơ sở gồm u và v](../figures/tuan-1/ngay-01-co-so-toa-do.png)
 
@@ -127,7 +127,7 @@ Cộng lại: $3a = 6$, nên $a = 2$, $b = 1$.
 
 **Dữ liệu dạng bảng.** Xếp $n$ mẫu thành ma trận $\mathbf{X} \in \mathbb{R}^{n \times d}$. Mỗi hàng là một mẫu, mỗi cột là một đặc trưng. Có hai góc nhìn: $n$ điểm trong $\mathbb{R}^d$, hoặc $d$ cột trong $\mathbb{R}^n$.
 
-**Dự đoán tuyến tính là tổ hợp tuyến tính của các cột.** Gọi $\mathbf{a}_j \in \mathbb{R}^n$ là cột thứ $j$ của $\mathbf{X}$ và $w_j$ là trọng số của đặc trưng $j$. Khi đó
+**Dự đoán tuyến tính là tổ hợp tuyến tính của các cột.** Gọi $\mathbf{a}_ j \in \mathbb{R}^n$ là cột thứ $j$ của $\mathbf{X}$ và $w_j$ là trọng số của đặc trưng $j$. Khi đó
 
 ```math
 \hat{\mathbf{y}} = \mathbf{X}\mathbf{w} = w_1 \mathbf{a}_1 + \dots + w_d \mathbf{a}_d
@@ -235,9 +235,7 @@ Vector $\mathbf{0}$ có tổng thành phần bằng 0 nên thuộc $S$. Cộng h
 
 Từ điều kiện, $x_3 = -x_1 - x_2$, nên
 
-```math
-\mathbf{x} = x_1 \begin{bmatrix} 1 \\ 0 \\ -1 \end{bmatrix} + x_2 \begin{bmatrix} 0 \\ 1 \\ -1 \end{bmatrix}
-```
+$\displaystyle \mathbf{x} = x_1 \begin{bmatrix} 1 \cr 0 \cr -1 \end{bmatrix} + x_2 \begin{bmatrix} 0 \cr 1 \cr -1 \end{bmatrix}$
 
 Hai vector này độc lập và sinh ra $S$, nên $\dim S = 2$. Khi trừ trung bình khỏi một vector 3 thành phần, kết quả luôn rơi vào $S$; đó là lý do chỉ còn 2 "bậc tự do".
 
@@ -247,7 +245,7 @@ Hai vector này độc lập và sinh ra $S$, nên $\dim S = 2$. Khi trừ trung
 
 | Khái niệm | Công thức hoặc điều kiện |
 |---|---|
-| Tổ hợp tuyến tính | $c_1\mathbf{v}_1 + \dots + c_k\mathbf{v}_k$ |
+| Tổ hợp tuyến tính | $c_1\mathbf{v}_ 1 + \dots + c_k\mathbf{v}_ k$ |
 | Span | Tập mọi tổ hợp tuyến tính, luôn là không gian con |
 | Độc lập tuyến tính | Tổ hợp bằng $\mathbf{0}$ chỉ khi mọi hệ số bằng 0 |
 | Cơ sở | Độc lập và sinh ra cả không gian |

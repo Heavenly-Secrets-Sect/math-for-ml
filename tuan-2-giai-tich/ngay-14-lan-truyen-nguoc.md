@@ -47,12 +47,12 @@ flowchart LR
 
 ### Jacobian–vector product và hai chế độ
 
-Cho hàm hợp $\mathbf{f} = \mathbf{f}_3 \circ \mathbf{f}_2 \circ \mathbf{f}_1$ từ $\mathbb{R}^d$ đến $\mathbb{R}^m$, $\mathbf{J} = \mathbf{J}_3\mathbf{J}_2\mathbf{J}_1$. Nhân từ phải sang trái hay từ trái sang phải đều ra cùng kết quả, nhưng chi phí khác nhau xa.
+Cho hàm hợp $\mathbf{f} = \mathbf{f}_ 3 \circ \mathbf{f}_ 2 \circ \mathbf{f}_ 1$ từ $\mathbb{R}^d$ đến $\mathbb{R}^m$, $\mathbf{J} = \mathbf{J}_ 3\mathbf{J}_ 2\mathbf{J}_ 1$. Nhân từ phải sang trái hay từ trái sang phải đều ra cùng kết quả, nhưng chi phí khác nhau xa.
 
 | | Forward mode | Reverse mode |
 |---|---|---|
 | Phép tính cơ bản | JVP: $\mathbf{J}\mathbf{v}$, $(m \times d)(d \times 1)$ | VJP: $\mathbf{J}^\top\mathbf{u}$, $(d \times m)(m \times 1)$ |
-| Một lượt cho ra | một **cột** của $\mathbf{J}$ (khi $\mathbf{v} = \mathbf{e}_j$) | một **hàng** của $\mathbf{J}$ (khi $\mathbf{u} = \mathbf{e}_i$) |
+| Một lượt cho ra | một **cột** của $\mathbf{J}$ (khi $\mathbf{v} = \mathbf{e}_ j$) | một **hàng** của $\mathbf{J}$ (khi $\mathbf{u} = \mathbf{e}_ i$) |
 | Số lượt cho cả $\mathbf{J}$ | $d$ (số đầu vào) | $m$ (số đầu ra) |
 | Bộ nhớ | không cần lưu các bước trước | phải lưu giá trị trung gian |
 | Hợp khi | ít đầu vào, nhiều đầu ra | nhiều đầu vào, ít đầu ra |
@@ -72,34 +72,34 @@ Huấn luyện mạng có $d$ hàng triệu tham số nhưng $m = 1$ mất mát.
 
 ### Backprop cho MLP 2 lớp
 
-Phân loại nhị phân: $n$ mẫu, $d$ đặc trưng, $m$ nơ-ron ẩn, một đầu ra. $\mathbf{y} \in \mathbb{R}^{n}$ là nhãn 0 hoặc 1. Tham số: $\mathbf{W}_1 \in \mathbb{R}^{d \times m}$, $\mathbf{b}_1 \in \mathbb{R}^{m}$, $\mathbf{w}_2 \in \mathbb{R}^{m}$, $b_2 \in \mathbb{R}$. Vector $\mathbf{1} \in \mathbb{R}^n$ gồm toàn số 1.
+Phân loại nhị phân: $n$ mẫu, $d$ đặc trưng, $m$ nơ-ron ẩn, một đầu ra. $\mathbf{y} \in \mathbb{R}^{n}$ là nhãn 0 hoặc 1. Tham số: $\mathbf{W}_ 1 \in \mathbb{R}^{d \times m}$, $\mathbf{b}_ 1 \in \mathbb{R}^{m}$, $\mathbf{w}_ 2 \in \mathbb{R}^{m}$, $b_2 \in \mathbb{R}$. Vector $\mathbf{1} \in \mathbb{R}^n$ gồm toàn số 1.
 
 **Forward**
 
 | Bước | Công thức | Kích thước |
 |---|---|---|
-| 1 | $\mathbf{Z}_1 = \mathbf{X}\mathbf{W}_1 + \mathbf{1}\mathbf{b}_1^\top$ | $n \times m$ |
-| 2 | $\mathbf{H} = \phi(\mathbf{Z}_1)$ | $n \times m$ |
-| 3 | $\mathbf{z}_2 = \mathbf{H}\mathbf{w}_2 + b_2\mathbf{1}$ | $n \times 1$ |
-| 4 | $\mathbf{p} = \sigma(\mathbf{z}_2)$, $L$ là cross-entropy trung bình | $n \times 1$, số |
+| 1 | $\mathbf{Z}_ 1 = \mathbf{X}\mathbf{W}_ 1 + \mathbf{1}\mathbf{b}_ 1^\top$ | $n \times m$ |
+| 2 | $\mathbf{H} = \phi(\mathbf{Z}_ 1)$ | $n \times m$ |
+| 3 | $\mathbf{z}_ 2 = \mathbf{H}\mathbf{w}_ 2 + b_2\mathbf{1}$ | $n \times 1$ |
+| 4 | $\mathbf{p} = \sigma(\mathbf{z}_ 2)$, $L$ là cross-entropy trung bình | $n \times 1$, số |
 
 **Backward**
 
 | Bước | Công thức | Kích thước |
 |---|---|---|
-| 4 | $\boldsymbol{\delta}_2 = \nabla_{\mathbf{z}_2}L = \frac1n(\mathbf{p}-\mathbf{y})$ | $n \times 1$ |
-| 3 | $\nabla_{\mathbf{w}_2}L = \mathbf{H}^\top\boldsymbol{\delta}_2$ | $(m \times n)(n \times 1)$ |
-| 3 | $\partial L/\partial b_2 = \mathbf{1}^\top\boldsymbol{\delta}_2$ | $(1 \times n)(n \times 1)$ |
-| 3 | $\nabla_{\mathbf{H}}L = \boldsymbol{\delta}_2\mathbf{w}_2^\top$ | $(n \times 1)(1 \times m)$ |
-| 2 | $\boldsymbol{\Delta}_1 = \nabla_{\mathbf{Z}_1}L = \nabla_{\mathbf{H}}L \odot \phi'(\mathbf{Z}_1)$ | $n \times m$ |
-| 1 | $\nabla_{\mathbf{W}_1}L = \mathbf{X}^\top\boldsymbol{\Delta}_1$ | $(d \times n)(n \times m)$ |
-| 1 | $\nabla_{\mathbf{b}_1}L = \boldsymbol{\Delta}_1^\top\mathbf{1}$ | $(m \times n)(n \times 1)$ |
+| 4 | $\boldsymbol{\delta}_ 2 = \nabla_{\mathbf{z}_ 2}L = \frac1n(\mathbf{p}-\mathbf{y})$ | $n \times 1$ |
+| 3 | $\nabla_{\mathbf{w}_ 2}L = \mathbf{H}^\top\boldsymbol{\delta}_ 2$ | $(m \times n)(n \times 1)$ |
+| 3 | $\partial L/\partial b_2 = \mathbf{1}^\top\boldsymbol{\delta}_ 2$ | $(1 \times n)(n \times 1)$ |
+| 3 | $\nabla_{\mathbf{H}}L = \boldsymbol{\delta}_ 2\mathbf{w}_ 2^\top$ | $(n \times 1)(1 \times m)$ |
+| 2 | $\boldsymbol{\Delta}_ 1 = \nabla_{\mathbf{Z}_ 1}L = \nabla_{\mathbf{H}}L \odot \phi'(\mathbf{Z}_ 1)$ | $n \times m$ |
+| 1 | $\nabla_{\mathbf{W}_ 1}L = \mathbf{X}^\top\boldsymbol{\Delta}_ 1$ | $(d \times n)(n \times m)$ |
+| 1 | $\nabla_{\mathbf{b}_ 1}L = \boldsymbol{\Delta}_ 1^\top\mathbf{1}$ | $(m \times n)(n \times 1)$ |
 
-Mỗi gradient cùng cỡ với tham số của nó. $\boldsymbol{\delta}_2$ tính một lần, dùng ba lần.
+Mỗi gradient cùng cỡ với tham số của nó. $\boldsymbol{\delta}_ 2$ tính một lần, dùng ba lần.
 
 ### Vanishing và exploding gradient
 
-Mạng sâu: $\mathbf{h}_l = \phi(\mathbf{W}_l^\top\mathbf{h}_{l-1})$ với $\mathbf{h}_l$ là vector cột đầu ra lớp $l$. Đặt $\mathbf{z}_l = \mathbf{W}_l^\top\mathbf{h}_{l-1}$. Gradient đi qua một lớp:
+Mạng sâu: $\mathbf{h}_ l = \phi(\mathbf{W}_ l^\top\mathbf{h}_ {l-1})$ với $\mathbf{h}_ l$ là vector cột đầu ra lớp $l$. Đặt $\mathbf{z}_ l = \mathbf{W}_ l^\top\mathbf{h}_ {l-1}$. Gradient đi qua một lớp:
 
 ```math
 \nabla_{\mathbf{h}_{l-1}}L = \mathbf{W}_l\,\mathrm{diag}(\phi'(\mathbf{z}_l))\,\nabla_{\mathbf{h}_l}L
@@ -107,7 +107,7 @@ Mạng sâu: $\mathbf{h}_l = \phi(\mathbf{W}_l^\top\mathbf{h}_{l-1})$ với $\ma
 \lVert\nabla_{\mathbf{h}_{l-1}}L\rVert \le \lVert\mathbf{W}_l\rVert_2 \cdot \max_i\lvert\phi'(z_{l,i})\rvert \cdot \lVert\nabla_{\mathbf{h}_l}L\rVert
 ```
 
-$\lVert\mathbf{W}_l\rVert_2$ là singular value lớn nhất. Đi qua $k$ lớp là nhân $k$ thừa số. Với sigmoid, $\phi' \le 1/4$, nên nếu chuẩn các ma trận trọng số không vượt quá 1 thì gradient không vượt quá $(1/4)^k$ lần gradient ban đầu. Sau 10 lớp còn dưới một phần triệu. Đó là **vanishing gradient**: lớp gần đầu vào gần như không học. Ngược lại, nếu mỗi lớp thực sự phóng to gradient (hệ số phóng thường lớn hơn 1) thì ta có **exploding gradient**. Chặn trên lớn hơn 1 chỉ cho biết điều này có thể xảy ra, chưa chắc đã xảy ra.
+$\lVert\mathbf{W}_ l\rVert_2$ là singular value lớn nhất. Đi qua $k$ lớp là nhân $k$ thừa số. Với sigmoid, $\phi' \le 1/4$, nên nếu chuẩn các ma trận trọng số không vượt quá 1 thì gradient không vượt quá $(1/4)^k$ lần gradient ban đầu. Sau 10 lớp còn dưới một phần triệu. Đó là **vanishing gradient**: lớp gần đầu vào gần như không học. Ngược lại, nếu mỗi lớp thực sự phóng to gradient (hệ số phóng thường lớn hơn 1) thì ta có **exploding gradient**. Chặn trên lớn hơn 1 chỉ cho biết điều này có thể xảy ra, chưa chắc đã xảy ra.
 
 ![Chuẩn gradient theo số lớp đã đi ngược: sigmoid giảm theo cấp số nhân gần đường 0.25 mũ k, tanh giảm chậm, ReLU với khởi tạo He gần như không đổi](../figures/tuan-2/ngay-14-vanishing-gradient.png)
 
@@ -115,8 +115,8 @@ Cách khắc phục, và vì sao có tác dụng:
 
 - **ReLU**: đạo hàm bằng 1 ở phía dương, không co gradient.
 - **Khởi tạo đúng cỡ**: phương sai $1/m$ (kiểu Xavier khi hai lớp cùng rộng $m$) cho tanh, $2/m$ (He) cho ReLU, giữ chuẩn tín hiệu ổn định qua các lớp.
-- **Kết nối tắt** (residual): $\mathbf{h}_l = \mathbf{h}_{l-1} + \mathbf{g}(\mathbf{h}_{l-1})$ có Jacobian $\mathbf{I} + \mathbf{J}_{\mathbf{g}}$. Thành phần $\mathbf{I}$ cho gradient một đường đi thẳng.
-- **Chuẩn hoá** theo batch hoặc theo lớp giữ $\mathbf{z}_l$ ở vùng chưa bão hoà. **Gradient clipping** xử lý exploding, không xử lý vanishing.
+- **Kết nối tắt** (residual): $\mathbf{h}_ l = \mathbf{h}_ {l-1} + \mathbf{g}(\mathbf{h}_ {l-1})$ có Jacobian $\mathbf{I} + \mathbf{J}_ {\mathbf{g}}$. Thành phần $\mathbf{I}$ cho gradient một đường đi thẳng.
+- **Chuẩn hoá** theo batch hoặc theo lớp giữ $\mathbf{z}_ l$ ở vùng chưa bão hoà. **Gradient clipping** xử lý exploding, không xử lý vanishing.
 
 ## 3. Ví dụ tính tay
 
@@ -130,17 +130,17 @@ MLP với ReLU, một mẫu, mất mát $L = \frac12(\hat{y} - y)^2$, đầu ra 
 
 **Forward**
 
-1. $\mathbf{Z}_1 = \mathbf{X}\mathbf{W}_1 = (1 + 1,\ -1 + 0) = (2,\ -1)$
-2. $\mathbf{H} = \mathrm{ReLU}(\mathbf{Z}_1) = (2,\ 0)$
+1. $\mathbf{Z}_ 1 = \mathbf{X}\mathbf{W}_ 1 = (1 + 1,\ -1 + 0) = (2,\ -1)$
+2. $\mathbf{H} = \mathrm{ReLU}(\mathbf{Z}_ 1) = (2,\ 0)$
 3. $\hat{y} = 2 \cdot 1 + 0 \cdot (-1) = 2$, $L = \frac12(2-3)^2 = 0.5$
 
 **Backward**
 
 1. $\delta_2 = \hat{y} - y = -1$
-2. $\nabla_{\mathbf{w}_2}L = \mathbf{H}^\top\delta_2 = (-2, 0)^\top$, cỡ $2 \times 1$
-3. $\nabla_{\mathbf{H}}L = \delta_2\mathbf{w}_2^\top = (-1, 1)$, cỡ $1 \times 2$
-4. $\boldsymbol{\Delta}_1 = (-1, 1) \odot (1, 0) = (-1, 0)$
-5. $\nabla_{\mathbf{W}_1}L = \mathbf{X}^\top\boldsymbol{\Delta}_1 = \begin{pmatrix} -1 & 0 \\ -2 & 0 \end{pmatrix}$, cỡ $2 \times 2$
+2. $\nabla_{\mathbf{w}_ 2}L = \mathbf{H}^\top\delta_2 = (-2, 0)^\top$, cỡ $2 \times 1$
+3. $\nabla_{\mathbf{H}}L = \delta_2\mathbf{w}_ 2^\top = (-1, 1)$, cỡ $1 \times 2$
+4. $\boldsymbol{\Delta}_ 1 = (-1, 1) \odot (1, 0) = (-1, 0)$
+5. $\nabla_{\mathbf{W}_ 1}L = \mathbf{X}^\top\boldsymbol{\Delta}_ 1 = \begin{pmatrix} -1 & 0 \cr -2 & 0 \end{pmatrix}$, cỡ $2 \times 2$
 
 Nơ-ron ẩn thứ hai có $z = -1 \lt 0$ nên ReLU chặn gradient: cả cột hai bằng 0. Mẫu này không dạy được gì cho nó.
 
@@ -148,7 +148,7 @@ Nơ-ron ẩn thứ hai có $z = -1 \lt 0$ nên ReLU chặn gradient: cả cột 
 
 - **Autograd** trong PyTorch, JAX và TensorFlow ghi lại đồ thị tính toán, mỗi phép toán có sẵn một hàm VJP. Lệnh `loss.backward()` chạy đúng thuật toán ở mục 2.
 - **`optimizer.zero_grad()`** cần thiết vì PyTorch cộng dồn gradient vào `.grad`, đúng theo quy tắc cộng ở bước 4.
-- **Bộ nhớ khi huấn luyện lớn hơn khi suy luận**, vì phải giữ $\mathbf{X}, \mathbf{Z}_1, \mathbf{H}$ cho chiều ngược. Gradient checkpointing lưu ít hơn và tính lại khi cần, đổi thời gian lấy bộ nhớ.
+- **Bộ nhớ khi huấn luyện lớn hơn khi suy luận**, vì phải giữ $\mathbf{X}, \mathbf{Z}_ 1, \mathbf{H}$ cho chiều ngược. Gradient checkpointing lưu ít hơn và tính lại khi cần, đổi thời gian lấy bộ nhớ.
 - **Fine-tuning đóng băng lớp đầu**: đặt `requires_grad=False` thì gradient của các tham số đó không cần tính.
 
 ![Trái: cross-entropy giảm theo số bước. Phải: ranh giới phân loại của MLP tanh 8 nơ-ron ẩn bao quanh cụm lớp 0 trên dữ liệu mô phỏng](../figures/tuan-2/ngay-14-mlp-huan-luyen.png)
@@ -282,7 +282,7 @@ $s = 2$. Nhánh bình phương gửi về $2s = 4$, nhánh tuyến tính gửi v
 
 </details>
 
-**Bài 3.** Chuỗi $\mathbf{J}_3\mathbf{J}_2\mathbf{J}_1$ có cỡ $(1 \times 100)(100 \times 100)(100 \times 1000)$. Đếm số phép nhân khi nhân từ trái (reverse) và từ phải (forward).
+**Bài 3.** Chuỗi $\mathbf{J}_ 3\mathbf{J}_ 2\mathbf{J}_ 1$ có cỡ $(1 \times 100)(100 \times 100)(100 \times 1000)$. Đếm số phép nhân khi nhân từ trái (reverse) và từ phải (forward).
 
 <details><summary>Lời giải</summary>
 
@@ -294,7 +294,7 @@ Từ trái: $1 \cdot 100 \cdot 100 + 1 \cdot 100 \cdot 1000 = 110000$. Từ ph�
 
 <details><summary>Lời giải</summary>
 
-$\mathbf{H} = \tanh(\mathbf{0}) = \mathbf{0}$ nên $\nabla_{\mathbf{w}_2}L = \mathbf{H}^\top\boldsymbol{\delta}_2 = \mathbf{0}$. $\mathbf{w}_2 = \mathbf{0}$ nên $\nabla_{\mathbf{H}}L = \mathbf{0}$, kéo theo gradient của $\mathbf{W}_1, \mathbf{b}_1$ bằng 0. Chỉ $b_2$ thay đổi (nếu tổng của $\boldsymbol{\delta}_2$ khác 0). Sau đó mọi thứ vẫn vậy: mạng chỉ học được một hằng số.
+$\mathbf{H} = \tanh(\mathbf{0}) = \mathbf{0}$ nên $\nabla_{\mathbf{w}_ 2}L = \mathbf{H}^\top\boldsymbol{\delta}_ 2 = \mathbf{0}$. $\mathbf{w}_ 2 = \mathbf{0}$ nên $\nabla_{\mathbf{H}}L = \mathbf{0}$, kéo theo gradient của $\mathbf{W}_ 1, \mathbf{b}_ 1$ bằng 0. Chỉ $b_2$ thay đổi (nếu tổng của $\boldsymbol{\delta}_ 2$ khác 0). Sau đó mọi thứ vẫn vậy: mạng chỉ học được một hằng số.
 
 </details>
 
@@ -302,9 +302,9 @@ $\mathbf{H} = \tanh(\mathbf{0}) = \mathbf{0}$ nên $\nabla_{\mathbf{w}_2}L = \ma
 
 <details><summary>Lời giải</summary>
 
-$\mathbf{W}_2 \in \mathbb{R}^{m \times K}$, $\mathbf{b}_2 \in \mathbb{R}^K$, $\mathbf{Z}_2 = \mathbf{H}\mathbf{W}_2 + \mathbf{1}\mathbf{b}_2^\top$, $\mathbf{P}, \mathbf{Y} \in \mathbb{R}^{n \times K}$.
+$\mathbf{W}_ 2 \in \mathbb{R}^{m \times K}$, $\mathbf{b}_ 2 \in \mathbb{R}^K$, $\mathbf{Z}_ 2 = \mathbf{H}\mathbf{W}_ 2 + \mathbf{1}\mathbf{b}_ 2^\top$, $\mathbf{P}, \mathbf{Y} \in \mathbb{R}^{n \times K}$.
 
-$\boldsymbol{\Delta}_2 = \frac1n(\mathbf{P}-\mathbf{Y})$, cỡ $n \times K$; $\nabla_{\mathbf{W}_2}L = \mathbf{H}^\top\boldsymbol{\Delta}_2$, cỡ $(m \times n)(n \times K)$; $\nabla_{\mathbf{b}_2}L = \boldsymbol{\Delta}_2^\top\mathbf{1}$, cỡ $K \times 1$; $\nabla_{\mathbf{H}}L = \boldsymbol{\Delta}_2\mathbf{W}_2^\top$, cỡ $(n \times K)(K \times m)$. Phần còn lại giữ nguyên.
+$\boldsymbol{\Delta}_ 2 = \frac1n(\mathbf{P}-\mathbf{Y})$, cỡ $n \times K$; $\nabla_{\mathbf{W}_ 2}L = \mathbf{H}^\top\boldsymbol{\Delta}_ 2$, cỡ $(m \times n)(n \times K)$; $\nabla_{\mathbf{b}_ 2}L = \boldsymbol{\Delta}_ 2^\top\mathbf{1}$, cỡ $K \times 1$; $\nabla_{\mathbf{H}}L = \boldsymbol{\Delta}_ 2\mathbf{W}_ 2^\top$, cỡ $(n \times K)(K \times m)$. Phần còn lại giữ nguyên.
 
 </details>
 

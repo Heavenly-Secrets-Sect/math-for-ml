@@ -27,7 +27,7 @@ Trong cả bài, $X_1, \dots, X_n$ là các biến **i.i.d.** (độc lập, cù
 
 ### 2.1. Bất đẳng thức Markov
 
-Nếu $X \ge 0$ và $a > 0$ thì
+Nếu $X \ge 0$ và $a \gt 0$ thì
 
 ```math
 P(X \ge a) \le \frac{\mathbb{E}[X]}{a}
@@ -39,7 +39,7 @@ P(X \ge a) \le \frac{\mathbb{E}[X]}{a}
 
 ### 2.2. Bất đẳng thức Chebyshev
 
-Nếu $X$ có phương sai hữu hạn $\sigma^2 > 0$, với mọi $k > 0$:
+Nếu $X$ có phương sai hữu hạn $\sigma^2 \gt 0$, với mọi $k \gt 0$:
 
 ```math
 P(\lvert X - \mu \rvert \ge k\sigma) \le \frac{1}{k^2}
@@ -53,25 +53,25 @@ Chebyshev không cần biết dạng phân phối, đổi lại nó lỏng. Tạ
 
 ### 2.3. Luật số lớn
 
-**Dạng yếu.** Với mọi $\epsilon > 0$, khi $n \to \infty$:
+**Dạng yếu.** Với mọi $\epsilon \gt 0$, khi $n \to \infty$:
 
 ```math
 P(\lvert \bar{X}_n - \mu \rvert \ge \epsilon) \to 0
 ```
 
-**Chứng minh khi phương sai hữu hạn.** Từ Ngày 18, $\mathbb{E}[\bar{X}_n] = \mu$ và $\mathrm{Var}(\bar{X}_n) = \sigma^2/n$. Chebyshev cho
+**Chứng minh khi phương sai hữu hạn.** Từ Ngày 18, $\mathbb{E}[\bar{X}_ n] = \mu$ và $\mathrm{Var}(\bar{X}_ n) = \sigma^2/n$. Chebyshev cho
 
 ```math
 P(\lvert \bar{X}_n - \mu \rvert \ge \epsilon) \le \frac{\sigma^2}{n\epsilon^2} \to 0
 ```
 
-Định lý vẫn đúng khi chỉ có $\mathbb{E}[\lvert X \rvert] < \infty$, nhưng chứng minh dài hơn. **Dạng mạnh** nói rằng, cũng với điều kiện đó, dãy $\bar{X}_n$ hội tụ về $\mu$ với xác suất 1.
+Định lý vẫn đúng khi chỉ có $\mathbb{E}[\lvert X \rvert] \lt \infty$, nhưng chứng minh dài hơn. **Dạng mạnh** nói rằng, cũng với điều kiện đó, dãy $\bar{X}_ n$ hội tụ về $\mu$ với xác suất 1.
 
 LLN **không** nói rằng chuỗi thua sẽ được bù bằng chuỗi thắng. Độ lệch ban đầu không bị bù trừ, nó chỉ bị pha loãng bởi $n$ ngày càng lớn.
 
 ### 2.4. Định lý giới hạn trung tâm
 
-Nếu $X_i$ **i.i.d.** với **phương sai hữu hạn** $\sigma^2 > 0$, thì
+Nếu $X_i$ **i.i.d.** với **phương sai hữu hạn** $\sigma^2 \gt 0$, thì
 
 ```math
 \frac{\sqrt{n}\,(\bar{X}_n - \mu)}{\sigma} \;\xrightarrow{d}\; \mathcal{N}(0, 1)
@@ -88,7 +88,7 @@ Mũi tên có chữ $d$ là **hội tụ theo phân phối**: CDF vế trái ti�
 Ba điều cần chú ý:
 
 1. CLT nói về phân phối của **trung bình mẫu**, không nói dữ liệu gốc trở thành Gauss. Thu thập thêm dữ liệu mũ thì histogram dữ liệu vẫn là mũ.
-2. "$n \ge 30$ là đủ" chỉ là thói quen. Trong hình, $n = 30$ vẫn còn lệch nhẹ. Phân phối càng lệch, đuôi càng dày thì cần $n$ càng lớn.
+2. Quy tắc $n \ge 30$ là đủ chỉ là thói quen. Trong hình, $n = 30$ vẫn còn lệch nhẹ. Phân phối càng lệch, đuôi càng dày thì cần $n$ càng lớn.
 3. Phương sai vô hạn thì CLT dạng này không áp dụng. Với phân phối Cauchy, đến kỳ vọng cũng không có, và trung bình của $n$ mẫu Cauchy lại có đúng phân phối Cauchy ban đầu.
 
 ### 2.5. Sai số chuẩn
@@ -101,11 +101,11 @@ Ba điều cần chú ý:
 
 Phân biệt: $\sigma$ mô tả độ tản mát của **từng mẫu**, không giảm khi thêm dữ liệu. $\mathrm{SE}$ mô tả độ bất định của **trung bình**, giảm theo $1/\sqrt{n}$. Muốn sai số nhỏ đi 10 lần phải cần gấp 100 lần dữ liệu.
 
-Theo CLT, với xác suất khoảng 95%, $\bar{X}_n$ nằm trong $\mu \pm 1.96 \mathrm{SE}$. Khi chưa biết $\sigma$, thay bằng độ lệch chuẩn mẫu (Ngày 24 bàn kỹ hơn).
+Theo CLT, với xác suất khoảng 95%, $\bar{X}_ n$ nằm trong $\mu \pm 1.96 \mathrm{SE}$. Khi chưa biết $\sigma$, thay bằng độ lệch chuẩn mẫu (Ngày 24 bàn kỹ hơn).
 
 ### 2.6. Chặn mạnh hơn cho biến bị chặn
 
-Nếu $X_i$ độc lập, cùng kỳ vọng $\mu$ và luôn nằm trong $[0, 1]$, **bất đẳng thức Hoeffding** cho, với mọi $n$ và $\epsilon > 0$:
+Nếu $X_i$ độc lập, cùng kỳ vọng $\mu$ và luôn nằm trong $[0, 1]$, **bất đẳng thức Hoeffding** cho, với mọi $n$ và $\epsilon \gt 0$:
 
 ```math
 P(\lvert \bar{X}_n - \mu \rvert \ge \epsilon) \le 2e^{-2n\epsilon^2}
@@ -121,13 +121,13 @@ Nhiều đại lượng là kỳ vọng $I = \mathbb{E}[g(X)]$ mà tích phân k
 \hat{I}_n = \frac{1}{n}\sum_{i=1}^{n} g(x_i)
 ```
 
-LLN bảo đảm $\hat{I}_n$ hội tụ về $I$. Nếu $g(X)$ có phương sai hữu hạn, sai số điển hình là $\mathrm{sd}(g(X))/\sqrt{n}$ với $\mathrm{sd}$ là độ lệch chuẩn. Tốc độ $1/\sqrt{n}$ **không phụ thuộc số chiều**, trong khi chia lưới trong $d$ chiều cần số điểm tăng theo hàm mũ của $d$. Hằng số độ lệch chuẩn thì vẫn có thể lớn khi chiều cao.
+LLN bảo đảm $\hat{I}_ n$ hội tụ về $I$. Nếu $g(X)$ có phương sai hữu hạn, sai số điển hình là $\mathrm{sd}(g(X))/\sqrt{n}$ với $\mathrm{sd}$ là độ lệch chuẩn. Tốc độ $1/\sqrt{n}$ **không phụ thuộc số chiều**, trong khi chia lưới trong $d$ chiều cần số điểm tăng theo hàm mũ của $d$. Hằng số độ lệch chuẩn thì vẫn có thể lớn khi chiều cao.
 
 ![Điểm ngẫu nhiên trong hình vuông để ước lượng số pi, và sai số giảm theo một trên căn n](../figures/tuan-3/ngay-20-monte-carlo.png)
 
 ## 3. Ví dụ tính tay
 
-**Ví dụ 1. Độ tin cậy của accuracy.** Mỗi dự đoán đúng hay sai là Bernoulli$(p)$, $\sigma^2 = p(1-p)$. Với accuracy 0.9:
+**Ví dụ 1. Độ tin cậy của accuracy.** Mỗi dự đoán đúng hay sai là Bernoulli $(p)$, $\sigma^2 = p(1-p)$. Với accuracy 0.9:
 
 | $n$ | $\mathrm{SE} = \sqrt{0.09/n}$ | khoảng $\pm 1.96 \mathrm{SE}$ |
 |---|---|---|
@@ -155,7 +155,7 @@ Chebyshev cho $P(\lvert \bar{X} - 3.5 \rvert \ge 0.3) \le \frac{0.02917}{0.09} \
 \mathbb{E}[\hat{\mathbf{g}}_B] = \nabla L(\mathbf{w}), \qquad \mathrm{Var}(\hat{g}_{B,j}) = \frac{\sigma_j^2}{B}
 ```
 
-Trong đó $\hat{g}_{B,j}$ là toạ độ thứ $j$, $\sigma_j^2$ là phương sai của toạ độ đó giữa các mẫu, và batch được rút ngẫu nhiên có hoàn lại. Rút không hoàn lại thì phương sai còn nhỏ hơn một chút. Tăng batch từ 32 lên 128 tốn gấp 4 lần tính toán mà nhiễu (độ lệch chuẩn) chỉ giảm một nửa.
+Trong đó $\hat{g}_ {B,j}$ là toạ độ thứ $j$, $\sigma_j^2$ là phương sai của toạ độ đó giữa các mẫu, và batch được rút ngẫu nhiên có hoàn lại. Rút không hoàn lại thì phương sai còn nhỏ hơn một chút. Tăng batch từ 32 lên 128 tốn gấp 4 lần tính toán mà nhiễu (độ lệch chuẩn) chỉ giảm một nửa.
 
 **Đánh giá mô hình.** Luôn báo accuracy kèm $n$ hoặc khoảng tin cậy. Muốn khoảng $\pm 1$ điểm phần trăm ở mức 90% cần $n \approx (1.96/0.01)^2 \cdot 0.09 \approx 3458$ mẫu.
 
@@ -259,16 +259,14 @@ Mỗi điểm rơi vào trong với xác suất $q = \pi/4 \approx 0.7854$. Ư�
 
 </details>
 
-**Bài 5.** Hai mẫu bất kỳ trong $n$ mẫu có tương quan $\rho > 0$, mỗi mẫu phương sai $\sigma^2$. Tính $\mathrm{Var}(\bar{X}_n)$ và giới hạn khi $n \to \infty$. Điều này nói gì về việc thêm ảnh của cùng một bệnh nhân?
+**Bài 5.** Hai mẫu bất kỳ trong $n$ mẫu có tương quan $\rho \gt 0$, mỗi mẫu phương sai $\sigma^2$. Tính $\mathrm{Var}(\bar{X}_ n)$ và giới hạn khi $n \to \infty$. Điều này nói gì về việc thêm ảnh của cùng một bệnh nhân?
 
 <details>
 <summary>Lời giải</summary>
 
 Có $n$ phương sai và $n(n-1)$ hiệp phương sai $\rho\sigma^2$:
 
-```math
-\mathrm{Var}(\bar{X}_n) = \frac{n\sigma^2 + n(n-1)\rho\sigma^2}{n^2} = \sigma^2\left(\rho + \frac{1-\rho}{n}\right) \to \rho\sigma^2
-```
+$\displaystyle \mathrm{Var}(\bar{X}_ n) = \frac{n\sigma^2 + n(n-1)\rho\sigma^2}{n^2} = \sigma^2\left(\rho + \frac{1-\rho}{n}\right) \to \rho\sigma^2$
 
 Phương sai không về 0. Thêm bao nhiêu ảnh của cùng một bệnh nhân cũng không thay được bệnh nhân mới. Công thức này cũng giải thích vì sao random forest cần làm các cây bớt tương quan.
 
@@ -278,11 +276,11 @@ Phương sai không về 0. Thêm bao nhiêu ảnh của cùng một bệnh nhâ
 
 | Tên | Phát biểu | Điều kiện |
 |---|---|---|
-| Markov | $P(X \ge a) \le \mathbb{E}[X]/a$ | $X \ge 0$, $a > 0$ |
+| Markov | $P(X \ge a) \le \mathbb{E}[X]/a$ | $X \ge 0$, $a \gt 0$ |
 | Chebyshev | $P(\lvert X-\mu \rvert \ge k\sigma) \le 1/k^2$ | phương sai hữu hạn |
 | Hoeffding | $\le 2e^{-2n\epsilon^2}$ | độc lập, giá trị trong $[0,1]$ |
-| LLN | $\bar{X}_n \to \mu$ | i.i.d., kỳ vọng hữu hạn |
-| CLT | $\sqrt{n}(\bar{X}_n - \mu)/\sigma \to \mathcal{N}(0,1)$ | i.i.d., $0 < \sigma^2 < \infty$ |
+| LLN | $\bar{X}_ n \to \mu$ | i.i.d., kỳ vọng hữu hạn |
+| CLT | $\sqrt{n}(\bar{X}_ n - \mu)/\sigma \to \mathcal{N}(0,1)$ | i.i.d., $0 \lt \sigma^2 \lt \infty$ |
 | Sai số chuẩn | $\sigma/\sqrt{n}$ | mẫu không tương quan |
 | SE của accuracy | $\sqrt{p(1-p)/n}$ | mẫu độc lập |
 | Monte Carlo | $\mathbb{E}[g(X)] \approx \frac{1}{n}\sum_i g(x_i)$ | $x_i$ lấy từ $p$ |

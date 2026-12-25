@@ -24,7 +24,7 @@ Với hai biến $X, Y$, hàm **đồng thời** (joint) $p(x, y)$ là $P(X = x,
 p(x) = \sum_y p(x, y) \qquad \mathrm{or} \qquad p(x) = \int p(x, y)\,dy
 ```
 
-**Phân phối có điều kiện** (conditional): cắt một lát tại $x$ rồi chia lại cho tổng bằng 1, cần $p(x) > 0$.
+**Phân phối có điều kiện** (conditional): cắt một lát tại $x$ rồi chia lại cho tổng bằng 1, cần $p(x) \gt 0$.
 
 ```math
 p(y \mid x) = \frac{p(x, y)}{p(x)}
@@ -97,7 +97,7 @@ Mật độ chỉ phụ thuộc $\mathbf{x}$ qua **khoảng cách Mahalanobis**:
 d_M(\mathbf{x}) = \sqrt{(\mathbf{x} - \boldsymbol{\mu})^\top \boldsymbol{\Sigma}^{-1} (\mathbf{x} - \boldsymbol{\mu})}
 ```
 
-Các điểm cùng $d_M$ có cùng mật độ, tạo thành **đường mức**. Theo định lý phổ, $\boldsymbol{\Sigma} = \mathbf{U}\boldsymbol{\Lambda}\mathbf{U}^\top$ với cột của $\mathbf{U}$ là vector riêng đơn vị $\mathbf{u}_i$, trị riêng $\lambda_i$. Trong hệ trục vector riêng, $d_M^2 = \sum_i c_i^2/\lambda_i$ với $c_i = \mathbf{u}_i^\top(\mathbf{x} - \boldsymbol{\mu})$. Đó là phương trình elip có bán trục $d_M\sqrt{\lambda_i}$.
+Các điểm cùng $d_M$ có cùng mật độ, tạo thành **đường mức**. Theo định lý phổ, $\boldsymbol{\Sigma} = \mathbf{U}\boldsymbol{\Lambda}\mathbf{U}^\top$ với cột của $\mathbf{U}$ là vector riêng đơn vị $\mathbf{u}_ i$, trị riêng $\lambda_i$. Trong hệ trục vector riêng, $d_M^2 = \sum_i c_i^2/\lambda_i$ với $c_i = \mathbf{u}_ i^\top(\mathbf{x} - \boldsymbol{\mu})$. Đó là phương trình elip có bán trục $d_M\sqrt{\lambda_i}$.
 
 ![Đường mức của bốn ma trận hiệp phương sai, mũi tên là vector riêng nhân căn trị riêng](../figures/tuan-3/ngay-19-duong-muc-gauss.png)
 
@@ -137,13 +137,13 @@ Kỳ vọng có điều kiện là hàm tuyến tính của $x$, chính là đư
 - A = $(1.5, 1.5)$: $d_M^2 = \frac{2.25(1 - 1.8 + 1)}{0.19} = \frac{0.45}{0.19} \approx 2.368$, nên $d_M \approx 1.54$.
 - B = $(1.5, -1.5)$: $d_M^2 = \frac{2.25(1 + 1.8 + 1)}{0.19} = \frac{8.55}{0.19} = 45$, nên $d_M \approx 6.71$.
 
-Trị riêng của $\boldsymbol{\Sigma}$ là 1.9 (hướng $(1,1)$) và 0.1 (hướng $(1,-1)$). Kiểm tra nhanh: $4.5/1.9 \approx 2.368$ và $4.5/0.1 = 45$, với $4.5$ là bình phương khoảng cách Euclid.
+Trị riêng của $\boldsymbol{\Sigma}$ là 1.9 theo hướng $(1,1)$ và 0.1 theo hướng $(1,-1)$. Kiểm tra nhanh: $4.5/1.9 \approx 2.368$ và $4.5/0.1 = 45$, với $4.5$ là bình phương khoảng cách Euclid.
 
 ## 4. Ứng dụng trong ML
 
 **PCA** (Ngày 7) tìm vector riêng của ma trận hiệp phương sai mẫu. Thành phần chính thứ nhất là trục dài nhất của elip, phương sai dọc theo nó là $\lambda_1$.
 
-**Phát hiện bất thường.** Khớp $\boldsymbol{\mu}, \boldsymbol{\Sigma}$ trên dữ liệu bình thường, cảnh báo khi $d_M$ lớn. Nếu dữ liệu thật sự Gauss $d$ chiều thì $d_M^2$ có phân phối chi bình phương với $d$ bậc tự do. Riêng $d = 2$: $P(d_M > r) = e^{-r^2/2}$, vậy $r = 3$ chỉ báo nhầm khoảng 1.1%.
+**Phát hiện bất thường.** Khớp $\boldsymbol{\mu}, \boldsymbol{\Sigma}$ trên dữ liệu bình thường, cảnh báo khi $d_M$ lớn. Nếu dữ liệu thật sự Gauss $d$ chiều thì $d_M^2$ có phân phối chi bình phương với $d$ bậc tự do. Riêng $d = 2$: $P(d_M \gt r) = e^{-r^2/2}$, vậy $r = 3$ chỉ báo nhầm khoảng 1.1%.
 
 **GMM** (Gaussian mixture model) ghép $K$ Gauss với trọng số $\pi_k \ge 0$, tổng bằng 1:
 
@@ -229,9 +229,7 @@ $p(x) = (0.5, 0.5)$, $p(y) = (0.6, 0.4)$. Kiểm tra bốn ô: $0.5 \cdot 0.6 = 
 
 $\mathrm{Cov} = 0.5 \cdot 2 \cdot 3 = 3$. $\mathrm{Var}(X - Y) = 4 + 9 - 2 \cdot 3 = 7$. Cách khác: $\mathbf{a}^\top\boldsymbol{\Sigma}\mathbf{a}$ với $\mathbf{a} = (1, -1)^\top$.
 
-```math
-\boldsymbol{\Sigma} = \begin{bmatrix} 4 & 3 \\ 3 & 9 \end{bmatrix}
-```
+$\displaystyle \boldsymbol{\Sigma} = \begin{bmatrix} 4 & 3 \cr 3 & 9 \end{bmatrix}$
 
 </details>
 
@@ -274,7 +272,7 @@ Lấy $\mathbf{W} = \boldsymbol{\Lambda}^{-1/2}\mathbf{U}^\top$. Khi đó $\math
 | Tương quan | $\rho = \mathrm{Cov}(X,Y)/(\sigma_X\sigma_Y)$ | chỉ đo phần tuyến tính |
 | Biến đổi | $\mathrm{Cov}(\mathbf{A}\mathbf{x}) = \mathbf{A}\boldsymbol{\Sigma}\mathbf{A}^\top$ | mọi phân phối |
 | Mahalanobis | $d_M^2 = (\mathbf{x}-\boldsymbol{\mu})^\top\boldsymbol{\Sigma}^{-1}(\mathbf{x}-\boldsymbol{\mu})$ | đo theo hình dạng dữ liệu |
-| Elip | bán trục $d_M\sqrt{\lambda_i}$ theo $\mathbf{u}_i$ | trục là vector riêng |
+| Elip | bán trục $d_M\sqrt{\lambda_i}$ theo $\mathbf{u}_ i$ | trục là vector riêng |
 | Gauss có điều kiện | phương sai $\sigma_Y^2(1-\rho^2)$ | cần Gauss đồng thời |
 
 ## 9. Đọc thêm
