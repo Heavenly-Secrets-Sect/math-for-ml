@@ -38,4 +38,8 @@ Mọi bài học chỉ dẫn nguồn từ danh sách này.
 | LoRA | Hu và cộng sự. [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) (2021) | Ngày 7 |
 | AdamW | Loshchilov, Hutter. [Decoupled Weight Decay Regularization](https://arxiv.org/abs/1711.05101) (2017) | Ngày 28 |
 | Reddi18 | Reddi, Kale, Kumar. [On the Convergence of Adam and Beyond](https://arxiv.org/abs/1904.09237) (2018) | Ngày 28 |
+| BC64 | Box, Cox. [An Analysis of Transformations](https://doi.org/10.1111/j.2517-6161.1964.tb00553.x) (1964) | Phụ lục biến đổi dữ liệu |
+| YJ00 | Yeo, Johnson. [A new family of power transformations to improve normality or symmetry](https://doi.org/10.1093/biomet/87.4.954) (2000) | Phụ lục biến đổi dữ liệu |
+| LDA | Blei, Ng, Jordan. [Latent Dirichlet Allocation](https://www.jmlr.org/papers/v3/blei03a.html) (2003) | Phụ lục biến đổi dữ liệu |
+| CS2207 | [Ghi chú môn Khai thác dữ liệu và ứng dụng](https://github.com/Heavenly-Secrets-Sect/CS2207) | Phụ lục biến đổi dữ liệu |
 | NB03 | Nadeau, Bengio. [Inference for the Generalization Error](https://doi.org/10.1023/A:1024068626366) (2003) | Ngày 25 |

@@ -16,6 +16,8 @@ Khoá tự học bằng tiếng Việt về đại số tuyến tính, giải t�
 | [Tuần 4](tuan-4-thong-ke-toi-uu/README.md) | 22–28 | Thống kê và tối ưu | So sánh mô hình đúng cách, hiểu SGD và Adam |
 | Tổng kết | 29–30 | [Dự án NumPy](phu-luc/ngay-29-du-an-tong-hop.md), [đề ôn cuối khoá](phu-luc/ngay-30-on-tap-cuoi-khoa.md) | Ghép cả bốn tuần thành một pipeline |
 
+Đọc thêm: [biến đổi dữ liệu và phân phối](phu-luc/bien-doi-du-lieu-va-phan-phoi.md), nối phần xác suất với môn Data Mining, có hình 2D và 3D.
+
 Danh sách từng bài: [lộ trình 30 ngày](lo-trinh.md). Tra cứu: [bảng công thức](phu-luc/bang-cong-thuc.md), [ký hiệu](phu-luc/ky-hieu.md), [tài liệu tham khảo](phu-luc/tai-lieu-tham-khao.md).
 
 ## Cách học
@@ -53,6 +55,7 @@ Vẽ lại hình, chạy dự án và kiểm tra tài liệu:
 
 ```bash
 python scripts/figures/tuan_1.py     # tương tự với tuan_2, tuan_3, tuan_4
+python scripts/figures/phu_luc.py    # hình phụ lục biến đổi dữ liệu
 python scripts/figures/chung.py      # hình tổng quan và hình dự án
 python scripts/du_an_ngay_29.py      # dự án ngày 29
 python scripts/check_docs.py --run   # link, công thức, output của code

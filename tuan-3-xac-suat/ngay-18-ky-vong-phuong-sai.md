@@ -113,6 +113,8 @@ Lý do: khối xác suất trong một đoạn nhỏ được **bảo toàn**, $
 
 ![Đổi biến Y bằng exp của X: hai vùng cùng xác suất 0.15 biến thành vùng hẹp cao và vùng rộng thấp](../figures/tuan-3/ngay-18-doi-bien.png)
 
+Ứng dụng cho log-normal và Box-Cox: [phụ lục biến đổi dữ liệu](../phu-luc/bien-doi-du-lieu-va-phan-phoi.md).
+
 **Trường hợp tuyến tính.** $Y = aX + b$, $a \neq 0$: $p_Y(y) = \frac{1}{\lvert a \rvert} p_X\left(\frac{y-b}{a}\right)$. Từ đó nếu $X \sim \mathcal{N}(\mu, \sigma^2)$ thì $Y \sim \mathcal{N}(a\mu + b, a^2\sigma^2)$.
 
 Với vector và phép biến đổi khả nghịch, thừa số trở thành $\lvert \det \mathbf{J} \rvert$, trong đó $\mathbf{J}$ là Jacobian của phép biến đổi **ngược**. Nếu $g$ không đơn điệu (như $x^2$), phải cộng đóng góp của mọi nghiệm $x$.

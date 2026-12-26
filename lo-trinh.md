@@ -88,6 +88,12 @@ flowchart TD
 | 29 | [Dự án: hồi quy logistic và MLP từ con số không](phu-luc/ngay-29-du-an-tong-hop.md) | Ghép cả bốn tuần thành một pipeline NumPy hoàn chỉnh |
 | 30 | [Đề ôn tập cuối khoá](phu-luc/ngay-30-on-tap-cuoi-khoa.md) | Đề tự kiểm tra có lời giải, bản đồ kiến thức |
 
+## Phụ lục đọc thêm
+
+| Bài | Nội dung | Dùng trong |
+|---|---|---|
+| [Biến đổi dữ liệu và phân phối](phu-luc/bien-doi-du-lieu-va-phan-phoi.md) | Độ lệch, log-normal, Box-Cox, Q–Q plot, Gamma, Beta, Dirichlet, χ² | Tiền xử lý, phân cụm, ngoại lai; môn Data Mining. Đọc sau ngày 23 |
+
 ## Tự đánh giá
 
 Học xong một bài khi bạn làm được cả ba việc: giải thích khái niệm bằng lời không nhìn tài liệu, tính lại ví dụ trên giấy, và chỉ ra nó nằm ở đâu trong một mô hình ML.
