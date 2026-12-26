@@ -293,6 +293,7 @@ Viết theo từng cột là công thức cần chứng minh. So với bình ph�
 - 18.065: [MIT 18.065 Matrix Methods in Data Analysis](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/), phần SVD và Eckart–Young.
 - CS229: [Stanford CS229](https://cs229.stanford.edu/), phần PCA.
 - LoRA: [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685).
+- Học tiếp ở phụ lục: [Ổn định số](../phu-luc/on-dinh-so.md).
 
 ---
 

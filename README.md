@@ -16,7 +16,7 @@ Khoá tự học bằng tiếng Việt về đại số tuyến tính, giải t�
 | [Tuần 4](tuan-4-thong-ke-toi-uu/README.md) | 22–28 | Thống kê và tối ưu | So sánh mô hình đúng cách, hiểu SGD và Adam |
 | Tổng kết | 29–30 | [Dự án NumPy](phu-luc/ngay-29-du-an-tong-hop.md), [đề ôn cuối khoá](phu-luc/ngay-30-on-tap-cuoi-khoa.md) | Ghép cả bốn tuần thành một pipeline |
 
-Đọc thêm: [biến đổi dữ liệu và phân phối](phu-luc/bien-doi-du-lieu-va-phan-phoi.md), nối phần xác suất với môn Data Mining, có hình 2D và 3D.
+Đọc thêm: 8 bài phụ lục nối toán với môn Data Mining, có hình 2D và 3D: [biến đổi dữ liệu và phân phối](phu-luc/bien-doi-du-lieu-va-phan-phoi.md), [ổn định số](phu-luc/on-dinh-so.md), [khoảng cách và số chiều](phu-luc/khoang-cach-va-so-chieu.md), [EM và mô hình trộn Gauss](phu-luc/em-mo-hinh-tron.md), [thông tin Fisher, Spearman, ANOVA](phu-luc/thong-tin-fisher-spearman-anova.md), [Lasso và tối ưu không trơn](phu-luc/lasso-duoi-gradient.md), [đối ngẫu, kernel và SVM](phu-luc/kernel-doi-ngau-svm.md), [xích Markov, MCMC và phân cụm phổ](phu-luc/xich-markov-va-do-thi.md). Nên đọc bài nào sau ngày nào: xem [lộ trình](lo-trinh.md#phụ-lục-đọc-thêm).
 
 Danh sách từng bài: [lộ trình 30 ngày](lo-trinh.md). Tra cứu: [bảng công thức](phu-luc/bang-cong-thuc.md), [ký hiệu](phu-luc/ky-hieu.md), [tài liệu tham khảo](phu-luc/tai-lieu-tham-khao.md).
 
@@ -56,6 +56,7 @@ Vẽ lại hình, chạy dự án và kiểm tra tài liệu:
 ```bash
 python scripts/figures/tuan_1.py     # tương tự với tuan_2, tuan_3, tuan_4
 python scripts/figures/phu_luc.py    # hình phụ lục biến đổi dữ liệu
+python scripts/figures/phu_luc_mo_rong.py    # hình bảy phụ lục còn lại
 python scripts/figures/chung.py      # hình tổng quan và hình dự án
 python scripts/du_an_ngay_29.py      # dự án ngày 29
 python scripts/check_docs.py --run   # link, công thức, output của code

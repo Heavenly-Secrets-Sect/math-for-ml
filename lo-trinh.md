@@ -93,6 +93,13 @@ flowchart TD
 | Bài | Nội dung | Dùng trong |
 |---|---|---|
 | [Biến đổi dữ liệu và phân phối](phu-luc/bien-doi-du-lieu-va-phan-phoi.md) | Độ lệch, log-normal, Box-Cox, Q–Q plot, Gamma, Beta, Dirichlet, χ² | Tiền xử lý, phân cụm, ngoại lai; môn Data Mining. Đọc sau ngày 23 |
+| [Ổn định số](phu-luc/on-dinh-so.md) | Dấu phẩy động, log-sum-exp, QR, Cholesky, giả nghịch đảo | Cross-entropy, Naive Bayes, tránh NaN. Đọc sau ngày 21 |
+| [Khoảng cách và số chiều](phu-luc/khoang-cach-va-so-chieu.md) | Minkowski, Jaccard, Hamming, Mahalanobis, lời nguyền số chiều, Johnson–Lindenstrauss | k-NN, phân cụm, ngoại lai. Đọc sau ngày 19 |
+| [EM và mô hình trộn Gauss](phu-luc/em-mo-hinh-tron.md) | Biến ẩn, ELBO, GMM, k-means là giới hạn, BIC | Phân cụm mềm, dữ liệu thiếu, VAE. Đọc sau ngày 23 |
+| [Thông tin Fisher, Spearman, ANOVA](phu-luc/thong-tin-fisher-spearman-anova.md) | Cramér–Rao, sai số chuẩn của MLE, tương quan hạng, so nhiều nhóm | Khám phá dữ liệu, chọn đặc trưng. Đọc sau ngày 25 |
+| [Lasso và tối ưu không trơn](phu-luc/lasso-duoi-gradient.md) | Dưới gradient, ngưỡng mềm, ISTA, elastic net | Chọn đặc trưng. Đọc sau ngày 27 |
+| [Đối ngẫu, kernel và SVM](phu-luc/kernel-doi-ngau-svm.md) | Đối ngẫu Lagrange, vector hỗ trợ, ma trận Gram, RBF | Phân lớp phi tuyến. Đọc sau ngày 28 |
+| [Xích Markov, MCMC và phân cụm phổ](phu-luc/xich-markov-va-do-thi.md) | Phân phối dừng, Metropolis, lấy mẫu theo tầm quan trọng, Laplacian đồ thị | PageRank, suy luận Bayes, khai thác đồ thị. Đọc sau ngày 20 |
 
 ## Tự đánh giá
 

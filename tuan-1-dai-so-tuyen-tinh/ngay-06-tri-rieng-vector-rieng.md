@@ -276,6 +276,7 @@ Dấu bằng khi $\mathbf{x}$ là vector riêng ứng với $\lambda_{\max}$. PC
 - MML, chương 4 (phân rã ma trận): [Mathematics for Machine Learning](https://mml-book.github.io/).
 - 18.06: [MIT 18.06SC Linear Algebra](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/), phần trị riêng và ma trận xác định dương.
 - 3B1B: [Linear Algebra](https://www.3blue1brown.com/topics/linear-algebra), xem video về vector riêng và trị riêng.
+- Học tiếp ở phụ lục: [Xích Markov, MCMC và phân cụm phổ](../phu-luc/xich-markov-va-do-thi.md).
 
 ---
 

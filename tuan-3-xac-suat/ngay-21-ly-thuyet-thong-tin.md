@@ -320,6 +320,7 @@ Chiều ngược: $\log\frac{1}{2} + \frac{4}{2} - \frac{1}{2} \approx -0.693 + 
 - Goodfellow và cộng sự, [Deep Learning](https://www.deeplearningbook.org/), chương 3: lý thuyết thông tin. Chương 6: đầu ra softmax và hàm mất mát.
 - Murphy, [Probabilistic Machine Learning: An Introduction](https://probml.github.io/pml-book/book1.html): entropy, KL, thông tin tương hỗ.
 - [MML](https://mml-book.github.io/), chương 6: nền tảng xác suất của các đại lượng trên.
+- Học tiếp ở phụ lục: [Ổn định số](../phu-luc/on-dinh-so.md).
 
 ---
 

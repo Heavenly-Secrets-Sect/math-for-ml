@@ -86,6 +86,24 @@ Trong ba dòng cuối, $\boldsymbol{\Sigma}$ và $\sigma_i$ là giá trị kỳ 
 | Adam | $\mathbf{m} \leftarrow \beta_1\mathbf{m} + (1-\beta_1)\mathbf{g}$, $\mathbf{s} \leftarrow \beta_2\mathbf{s} + (1-\beta_2)\mathbf{g}^2$, $\mathbf{w} \leftarrow \mathbf{w} - \eta\hat{\mathbf{m}}/(\sqrt{\hat{\mathbf{s}}} + \epsilon)$ | $\mathbf{g} = \nabla f(\mathbf{w})$; $\hat{\mathbf{m}} = \mathbf{m}/(1-\beta_1^t)$, $\hat{\mathbf{s}} = \mathbf{s}/(1-\beta_2^t)$; bình phương, căn và chia theo từng thành phần | [28](../tuan-4-thong-ke-toi-uu/ngay-28-sgd-momentum-adam-rang-buoc.md) |
 | Lagrange | $\nabla f + \nu\nabla h = \mathbf{0}$, $h = 0$ | Ràng buộc đẳng thức, $\nabla h \ne \mathbf{0}$; điều kiện cần | [28](../tuan-4-thong-ke-toi-uu/ngay-28-sgd-momentum-adam-rang-buoc.md) |
 
+## Phụ lục
+
+| Tên | Công thức | Điều kiện | Bài |
+|---|---|---|---|
+| Log-sum-exp | $m + \log\sum_i e^{z_i - m}$ | $m = \max_i z_i$ | [Bài](on-dinh-so.md) |
+| Giả nghịch đảo | $\mathbf{A}^{+} = \mathbf{V}_ r\boldsymbol{\Sigma}_ r^{-1}\mathbf{U}_ r^\top$ | SVD rút gọn, chỉ giữ giá trị suy biến dương | [Bài](on-dinh-so.md) |
+| Mahalanobis | $\sqrt{(\mathbf{x} - \boldsymbol{\mu})^\top\boldsymbol{\Sigma}^{-1}(\mathbf{x} - \boldsymbol{\mu})}$ | $\boldsymbol{\Sigma}$ xác định dương | [Bài](khoang-cach-va-so-chieu.md) |
+| Khoảng cách Jaccard | $1 - \lvert A \cap B \rvert/\lvert A \cup B \rvert$ | $A \cup B$ khác rỗng | [Bài](khoang-cach-va-so-chieu.md) |
+| ELBO | $\log p(\mathbf{x}) = \mathrm{ELBO} + \mathrm{KL}(q \Vert p(z \mid \mathbf{x}))$ | $q$ là phân phối của biến ẩn $z$ | [Bài](em-mo-hinh-tron.md) |
+| Trách nhiệm GMM | $r_{ik} \propto \pi_k \mathcal{N}(\mathbf{x}_ i; \boldsymbol{\mu}_ k, \boldsymbol{\Sigma}_ k)$ | Chuẩn hoá để $\sum_k r_{ik} = 1$ | [Bài](em-mo-hinh-tron.md) |
+| Cramér–Rao | $\mathrm{Var}(\hat{\theta}) \ge 1/(n I(\theta))$ | Ước lượng không chệch, điều kiện chính quy | [Bài](thong-tin-fisher-spearman-anova.md) |
+| ANOVA | $F = (SS_B/(k-1))/(SS_W/(n-k))$ | Mẫu độc lập, chuẩn, cùng phương sai | [Bài](thong-tin-fisher-spearman-anova.md) |
+| Ngưỡng mềm | $S(z, \lambda) = \mathrm{sign}(z)\max(\lvert z \rvert - \lambda, 0)$ | $\lambda \ge 0$ | [Bài](lasso-duoi-gradient.md) |
+| Đối ngẫu yếu | $\inf_{\mathbf{x}} L(\mathbf{x}, \boldsymbol{\alpha}) \le p^\star$ | $\boldsymbol{\alpha} \ge \mathbf{0}$; bằng nhau tại cực đại nếu lồi và Slater | [Bài](kernel-doi-ngau-svm.md) |
+| Kernel hợp lệ | $\mathbf{c}^\top\mathbf{K}\mathbf{c} \ge 0$ với mọi $\mathbf{c}$ | Đối xứng, mọi tập điểm hữu hạn | [Bài](kernel-doi-ngau-svm.md) |
+| Phân phối dừng | $\boldsymbol{\pi}^\top\mathbf{P} = \boldsymbol{\pi}^\top$ | $\mathbf{P}$ có tổng hàng bằng 1 | [Bài](xich-markov-va-do-thi.md) |
+| Laplacian | $\mathbf{x}^\top\mathbf{L}\mathbf{x} = \frac{1}{2}\sum_{i,j} W_{ij}(x_i - x_j)^2$ | $\mathbf{L} = \mathbf{D} - \mathbf{W}$, $\mathbf{W}$ đối xứng | [Bài](xich-markov-va-do-thi.md) |
+
 ---
 
 [Trang chủ](../README.md) · [Lộ trình](../lo-trinh.md) · [Đề ôn cuối khoá](ngay-30-on-tap-cuoi-khoa.md)

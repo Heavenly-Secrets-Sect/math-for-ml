@@ -272,6 +272,7 @@ $\mathbf{X}^\top\mathbf{X}$ vuông cỡ $d$, khả nghịch khi và chỉ khi kh
 - MML, chương 2 (hệ phương trình, hạng): [Mathematics for Machine Learning](https://mml-book.github.io/).
 - 18.06: [MIT 18.06SC Linear Algebra](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/), phần khử Gauss và bốn không gian con.
 - DL, chương 4 (tính toán số, số điều kiện): [Deep Learning](https://www.deeplearningbook.org/).
+- Học tiếp ở phụ lục: [Ổn định số](../phu-luc/on-dinh-so.md).
 
 ---
 

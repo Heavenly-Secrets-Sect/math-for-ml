@@ -43,3 +43,13 @@ Mọi bài học chỉ dẫn nguồn từ danh sách này.
 | LDA | Blei, Ng, Jordan. [Latent Dirichlet Allocation](https://www.jmlr.org/papers/v3/blei03a.html) (2003) | Phụ lục biến đổi dữ liệu |
 | CS2207 | [Ghi chú môn Khai thác dữ liệu và ứng dụng](https://github.com/Heavenly-Secrets-Sect/CS2207) | Phụ lục biến đổi dữ liệu |
 | NB03 | Nadeau, Bengio. [Inference for the Generalization Error](https://doi.org/10.1023/A:1024068626366) (2003) | Ngày 25 |
+| Goldberg91 | Goldberg. [What Every Computer Scientist Should Know About Floating-Point Arithmetic](https://doi.org/10.1145/103162.103163) (1991) | Phụ lục ổn định số |
+| Beyer99 | Beyer, Goldstein, Ramakrishnan, Shaft. [When Is “Nearest Neighbor” Meaningful?](https://doi.org/10.1007/3-540-49257-7_15) (1999) | Phụ lục khoảng cách |
+| DG03 | Dasgupta, Gupta. [An elementary proof of a theorem of Johnson and Lindenstrauss](https://doi.org/10.1002/rsa.10073) (2003) | Phụ lục khoảng cách |
+| EM77 | Dempster, Laird, Rubin. [Maximum Likelihood from Incomplete Data via the EM Algorithm](https://doi.org/10.1111/j.2517-6161.1977.tb01600.x) (1977) | Phụ lục EM |
+| Lasso96 | Tibshirani. [Regression Shrinkage and Selection via the Lasso](https://doi.org/10.1111/j.2517-6161.1996.tb02080.x) (1996) | Phụ lục Lasso |
+| FISTA | Beck, Teboulle. [A Fast Iterative Shrinkage-Thresholding Algorithm for Linear Inverse Problems](https://doi.org/10.1137/080716542) (2009) | Phụ lục Lasso |
+| SVM95 | Cortes, Vapnik. [Support-Vector Networks](https://doi.org/10.1007/BF00994018) (1995) | Phụ lục kernel và SVM |
+| PageRank | Page, Brin, Motwani, Winograd. [The PageRank Citation Ranking](http://ilpubs.stanford.edu:8090/422/) (1999) | Phụ lục xích Markov |
+| Hastings70 | Hastings. [Monte Carlo sampling methods using Markov chains and their applications](https://doi.org/10.1093/biomet/57.1.97) (1970) | Phụ lục xích Markov |
+| vonLuxburg07 | von Luxburg. [A Tutorial on Spectral Clustering](https://arxiv.org/abs/0711.0189) (2007) | Phụ lục xích Markov |

@@ -239,6 +239,7 @@ Chỉ lồi: $1/(2k) \le 10^{-6}$ cho $k \ge 500000$. Lồi mạnh: $0.5 \times 
 - **CVX**: Boyd, Vandenberghe, [Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/), phần tập lồi, hàm lồi và phương pháp gradient.
 - **MML**: [Mathematics for Machine Learning](https://mml-book.github.io/), chương 7 về tối ưu.
 - **Goh17**: Goh, [Why Momentum Really Works](https://distill.pub/2017/momentum/), phần đầu phân tích GD trên hàm bậc hai.
+- Học tiếp ở phụ lục: [Lasso và tối ưu không trơn](../phu-luc/lasso-duoi-gradient.md).
 
 ---
 

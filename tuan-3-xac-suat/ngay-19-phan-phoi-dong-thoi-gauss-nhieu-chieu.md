@@ -280,6 +280,7 @@ Lấy $\mathbf{W} = \boldsymbol{\Lambda}^{-1/2}\mathbf{U}^\top$. Khi đó $\math
 - [MML](https://mml-book.github.io/), chương 6 (Gauss nhiều chiều), chương 10 (PCA), chương 11 (GMM).
 - Murphy, [Probabilistic Machine Learning: An Introduction](https://probml.github.io/pml-book/book1.html): Gauss đồng thời và có điều kiện.
 - [CS229](https://cs229.stanford.edu/): Gaussian discriminant analysis và GMM.
+- Học tiếp ở phụ lục: [EM và mô hình trộn Gauss](../phu-luc/em-mo-hinh-tron.md), [Khoảng cách và số chiều](../phu-luc/khoang-cach-va-so-chieu.md).
 
 ---
 

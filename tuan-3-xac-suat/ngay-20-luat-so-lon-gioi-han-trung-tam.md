@@ -291,6 +291,7 @@ Phương sai không về 0. Thêm bao nhiêu ảnh của cùng một bệnh nhâ
 - [Harvard Stat 110](https://projects.iq.harvard.edu/stat110): luật số lớn và CLT.
 - [Seeing Theory](https://seeing-theory.brown.edu/): mô phỏng CLT, đổi phân phối gốc và xem kết quả.
 - Goodfellow và cộng sự, [Deep Learning](https://www.deeplearningbook.org/), chương 8: mini-batch và nhiễu của gradient.
+- Học tiếp ở phụ lục: [Xích Markov, MCMC và phân cụm phổ](../phu-luc/xich-markov-va-do-thi.md).
 
 ---
 

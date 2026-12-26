@@ -282,6 +282,7 @@ $\mathrm{KL}(\hat{p}_ {\mathcal{D}} \parallel p_\theta) = \sum_x \hat{p}_ {\math
 - **MML**: Deisenroth và cộng sự, [Mathematics for Machine Learning](https://mml-book.github.io/), chương 9 về hồi quy, có MLE và MAP.
 - **PML**: Murphy, [Probabilistic Machine Learning: An Introduction](https://probml.github.io/pml-book/book1.html), phần thống kê.
 - **ST**: [Seeing Theory](https://seeing-theory.brown.edu/), phần suy luận Bayes.
+- Học tiếp ở phụ lục: [EM và mô hình trộn Gauss](../phu-luc/em-mo-hinh-tron.md), [Lasso và tối ưu không trơn](../phu-luc/lasso-duoi-gradient.md), [Thông tin Fisher, Spearman, ANOVA](../phu-luc/thong-tin-fisher-spearman-anova.md).
 
 ---
 

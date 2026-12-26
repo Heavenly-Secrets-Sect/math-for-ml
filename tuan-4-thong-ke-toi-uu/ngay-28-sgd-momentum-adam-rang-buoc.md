@@ -302,6 +302,7 @@ Bù trừ: $\alpha_i\big(1 - y_i(\mathbf{w}^\top\mathbf{x}_ i + b)\big) = 0$ và
 - **DL**: [Deep Learning](https://www.deeplearningbook.org/), chương 8 về tối ưu.
 - **CVX**: [Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/), phần đối ngẫu và điều kiện KKT.
 - **MML**: [Mathematics for Machine Learning](https://mml-book.github.io/), chương 7 về tối ưu, chương 12 về SVM.
+- Học tiếp ở phụ lục: [Đối ngẫu, kernel và SVM](../phu-luc/kernel-doi-ngau-svm.md).
 
 ---
 

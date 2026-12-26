@@ -282,6 +282,7 @@ Thường: $t = 0.8/\sqrt{0.1} \approx 2.53 \gt 2.262$, bác bỏ. Hiệu chỉn
 - **AoS**: Wasserman, [All of Statistics](https://doi.org/10.1007/978-0-387-21736-9), phần kiểm định giả thuyết và p-value.
 - **ISL**: [An Introduction to Statistical Learning](https://www.statlearning.com/), phần đa kiểm định.
 - **ST**: [Seeing Theory](https://seeing-theory.brown.edu/), phần suy luận tần suất.
+- Học tiếp ở phụ lục: [Thông tin Fisher, Spearman, ANOVA](../phu-luc/thong-tin-fisher-spearman-anova.md).
 
 ---
 

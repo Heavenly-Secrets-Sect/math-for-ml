@@ -252,6 +252,7 @@ Lý do là đơn vị của thu nhập làm chênh lệch số học lớn hơn.
 - MML, chương 3 (hình học giải tích): [Mathematics for Machine Learning](https://mml-book.github.io/).
 - VMLS, phần về chuẩn và khoảng cách: [Introduction to Applied Linear Algebra](https://web.stanford.edu/~boyd/vmls/).
 - Attn: [Attention Is All You Need](https://arxiv.org/abs/1706.03762), phần scaled dot-product attention.
+- Học tiếp ở phụ lục: [Khoảng cách và số chiều](../phu-luc/khoang-cach-va-so-chieu.md).
 
 ---
 
